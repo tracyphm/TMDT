@@ -1,0 +1,462 @@
+/* ============================================================
+   QUIZ APP — style.css
+   Palette: #C0E1D2 | #E5EEE4 | #F6F4E8 | #DC9B9B
+   ============================================================ */
+
+/* ---------- CSS Variables (Design Tokens) ---------- */
+:root {
+  /* Palette chính */
+  --mint:        #C0E1D2;   /* mint xanh – accent chủ đạo     */
+  --sage:        #E5EEE4;   /* xanh sage nhạt – bg thứ cấp    */
+  --cream:       #F6F4E8;   /* kem – màu nền toàn trang        */
+  --rose:        #DC9B9B;   /* hồng đất – sai / lỗi           */
+
+  /* Mở rộng từ palette */
+  --mint-dark:   #8DBFB0;   /* mint đậm hơn – hover, border   */
+  --rose-dark:   #c07070;   /* đỏ đậm – text sai              */
+  --green:       #5EAD86;   /* xanh lá rõ – đúng              */
+  --green-light: #D6F0E5;   /* nền xanh lá nhạt               */
+  --rose-light:  #FAE5E5;   /* nền hồng nhạt                  */
+
+  /* Text */
+  --text:        #2d3a3a;
+  --text-muted:  #6b7a7a;
+  --text-on-dark:#ffffff;
+
+  /* Surface & Border */
+  --surface:     #ffffff;
+  --border:      #d4e3dc;
+  --shadow:      rgba(45, 58, 58, 0.07);
+
+  /* Spacing */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+}
+
+/* ---------- Reset ---------- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- Base ---------- */
+body {
+  font-family: 'Roboto', 'Segoe UI', Tahoma, sans-serif;
+  background-color: var(--cream);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 32px 16px 48px;
+  line-height: 1.6;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.app-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.header-icon {
+  font-size: 2.8rem;
+  margin-bottom: 8px;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.12));
+}
+
+.app-header h1 {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.4px;
+}
+
+.header-sub {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-weight: 300;
+}
+
+/* ============================================================
+   CARD BASE (dùng chung)
+   ============================================================ */
+.setup-card,
+.quiz-section {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 28px 30px;
+  box-shadow: 0 3px 16px var(--shadow);
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+
+/* ============================================================
+   SETUP CARD
+   ============================================================ */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.form-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* Dropdown */
+.form-select {
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  background: var(--sage);
+  font-size: 0.97rem;
+  color: var(--text);
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236b7a7a' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 38px;
+}
+
+.form-select:focus {
+  border-color: var(--mint-dark);
+  box-shadow: 0 0 0 3px rgba(192, 225, 210, 0.4);
+}
+
+/* Range Section */
+.range-section {
+  padding-top: 20px;
+  border-top: 1px dashed var(--border);
+}
+
+.total-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--sage);
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 7px 14px;
+  border-radius: 50px;
+  margin-bottom: 18px;
+  border: 1px solid var(--border);
+}
+
+.range-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.range-group {
+  flex: 1;
+  min-width: 100px;
+  margin-bottom: 0;
+}
+
+.range-dash {
+  font-size: 1.4rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  flex-shrink: 0;
+}
+
+.form-input {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  font-size: 1rem;
+  text-align: center;
+  outline: none;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--cream);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+.form-input:focus {
+  border-color: var(--mint-dark);
+  box-shadow: 0 0 0 3px rgba(192, 225, 210, 0.4);
+}
+
+/* Loading */
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-top: 14px;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid var(--border);
+  border-top-color: var(--mint-dark);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 11px 24px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.15s, box-shadow 0.18s, opacity 0.15s;
+  font-family: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Primary – xanh mint đậm */
+.btn-primary {
+  background: var(--mint-dark);
+  color: var(--text-on-dark);
+  width: 100%;
+  padding: 13px;
+  font-size: 1rem;
+  border-radius: var(--radius-md);
+  letter-spacing: 0.2px;
+}
+
+.btn-primary:hover {
+  background: #7aada0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(141, 191, 176, 0.4);
+}
+
+/* Nav – điều hướng */
+.btn-nav {
+  background: var(--mint);
+  color: var(--text);
+  min-width: 140px;
+  font-weight: 500;
+}
+
+.btn-nav:hover:not(:disabled) {
+  background: var(--mint-dark);
+  color: var(--text-on-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(141, 191, 176, 0.35);
+}
+
+/* Ghost – phụ */
+.btn-ghost {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1.5px solid var(--border);
+  font-size: 0.88rem;
+  padding: 10px 16px;
+}
+
+.btn-ghost:hover {
+  background: var(--sage);
+  color: var(--text);
+}
+
+/* Disabled */
+.btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* ============================================================
+   QUIZ SECTION
+   ============================================================ */
+
+/* Progress */
+.progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 7px;
+  background: var(--sage);
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--mint), var(--mint-dark));
+  border-radius: 50px;
+  transition: width 0.4s ease;
+  min-width: 14px;
+}
+
+.question-counter {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Question Card */
+.question-card {
+  margin-bottom: 24px;
+}
+
+.question-text {
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--sage);
+  border-left: 4px solid var(--mint-dark);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+}
+
+/* Options */
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--cream);
+  color: var(--text);
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.12s;
+  font-family: inherit;
+  line-height: 1.55;
+}
+
+.option-btn:hover:not(:disabled) {
+  background: var(--sage);
+  border-color: var(--mint-dark);
+  transform: translateX(4px);
+}
+
+/* ---- Trạng thái sau khi trả lời ---- */
+.option-btn.correct {
+  background: var(--green-light);
+  border-color: var(--green);
+  color: #1a5c3a;
+  font-weight: 500;
+}
+
+.option-btn.wrong {
+  background: var(--rose-light);
+  border-color: var(--rose);
+  color: #7a2020;
+}
+
+.option-btn:disabled {
+  cursor: default;
+  transform: none;
+}
+
+/* Feedback */
+.feedback {
+  margin-top: 14px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.5;
+  animation: slideIn 0.2s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.feedback.is-correct {
+  background: var(--green-light);
+  color: #1a5c3a;
+  border: 1px solid var(--green);
+}
+
+.feedback.is-wrong {
+  background: var(--rose-light);
+  color: #7a2020;
+  border: 1px solid var(--rose);
+}
+
+/* Navigation */
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ============================================================
+   UTILITY
+   ============================================================ */
+.hidden {
+  display: none !important;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 480px) {
+  .setup-card,
+  .quiz-section {
+    padding: 20px 18px;
+    border-radius: var(--radius-md);
+  }
+
+  .app-header h1 { font-size: 1.5rem; }
+  .question-text  { font-size: 0.97rem; }
+
+  .btn-nav   { min-width: 110px; font-size: 0.88rem; }
+  .btn-ghost { font-size: 0.82rem; padding: 9px 12px; }
+
+  .range-row { gap: 8px; }
+}

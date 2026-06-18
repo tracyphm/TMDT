@@ -1,0 +1,4743 @@
+[
+  {
+    "id": 1,
+    "cau_hoi": "Các yếu tố ảnh hưởng đến tốc độ trang web KHÔNG bao gồm",
+    "options": [
+      "A. Yêu cầu của khách hàng",
+      "B. Số lượng người dùng đồng thời trong thời gian cao điểm",
+      "C. Yêu cầu bảo mật",
+      "D. Giá cả sản phẩm"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 2,
+    "cau_hoi": "Các chi phí nào KHÔNG phải chi phí liên quan đến việc xây dựng ứng dụng thương mại điện tử. Phương tiện nào sau đây không phải là phương tiện được sử dụng trong thương mại điện tử",
+    "options": [
+      "A. Chi phí xây dựng website",
+      "B. Chi phí đầu tư, thuê máy chủ",
+      "C. Chi phí thiết kế nội dung quảng cáo",
+      "D. Chi phí đăng ký thương hiệu"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 3,
+    "cau_hoi": "Để thiết lập các thông tin hiển thị về nội dung sản phẩm, giá, khuyến mại... trên một Website Thương mại điện tử thì cần sử dụng tài khoản gì?",
+    "options": [
+      "A. Tài khoản khách hàng",
+      "B. Tài khoản của cục quản lý Thương mại điện tử",
+      "C. Tài khoản của ngân hàng",
+      "D. Tài khoản quản trị (Admin) website"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 4,
+    "cau_hoi": "Đâu không phải chức năng cần phải có của phần mềm máy chủ thương mại điện tử?",
+    "options": [
+      "A. Danh mục sản phẩm",
+      "B. Giỏ hàng điện tử",
+      "C. Thanh toán trực tuyến",
+      "D. Thông tin thị trường"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 5,
+    "cau_hoi": "Trong phân tích SWOT, doanh nghiệp cần phải mô tả",
+    "options": [
+      "A. Điểm mạnh, điểm yếu, cơ hội, thách thức",
+      "B. Điểm mạnh, điểm yếu, thuận lợi, khó khăn",
+      "C. Lợi ích, hạn chế, cơ hội, thách thức",
+      "D. Không ý nào đúng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 6,
+    "cau_hoi": "Nhiệm vụ nào KHÔNG có trong các bước xây dựng ứng dụng Thương mại điện tử theo cách tiếp cận hệ thống?",
+    "options": [
+      "A. Phân tích hệ thống",
+      "B. Chuyển đổi hệ thống",
+      "C. Xây dựng hệ thống",
+      "D. Thiết kế hệ thống"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 7,
+    "cau_hoi": "Doanh nghiệp thuê ngoài dịch vụ lưu trữ Website có ưu điểm gì?",
+    "options": [
+      "A. Dịch vụ chuyên nghiệp",
+      "B. Tiết kiệm chi phí hơn",
+      "C. Không phải quan tâm nhiều tới vấn đề kỹ thuật vận hành máy chủ Web",
+      "D. Tất cả các phương án còn đều đúng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 8,
+    "cau_hoi": "Phần giao diện tương tác với người dùng trên website được gọi là gì?",
+    "options": [
+      "A. Interface",
+      "B. FrontEnd",
+      "C. BackEnd",
+      "D. View"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 9,
+    "cau_hoi": "Giỏ mua hàng điện tử KHÔNG nhất thiết phải có chức năng nào dưới đây?",
+    "options": [
+      "A. Tính toán giá, lập hóa đơn",
+      "B. Tìm kiếm sản phẩm",
+      "C. Lựa chọn, thêm, bớt sản phẩm",
+      "D. Liên kết đến phần mềm thanh toán điện tử"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 10,
+    "cau_hoi": "Apache và IIS (Internet Information Services) là những tên gọi của",
+    "options": [
+      "A. Máy chủ Web (Web Server)",
+      "B. Phần mềm máy chủ Web",
+      "C. Thiết bị bảo mật trên Internet",
+      "D. Loại hình dịch vụ trên Internet"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 11,
+    "cau_hoi": "Vòng đời phát triển hệ thống thương mại điện tử gồm những bước nào?",
+    "options": [
+      "A. Phân tích hệ thống, Thiết kế hệ thống, Xây dựng hệ thống, Kiểm tra, Thực hiện",
+      "B. Lập kế hoạch, Phân tích hệ thống, Thiết kế hệ thống, Xây dựng hệ thống, Kiểm tra",
+      "C. Phân tích hệ thống, Thiết kế hệ thống, Xây dựng hệ thống, Kiểm tra, Bảo trì",
+      "D. Lập kế hoạch, Phân tích hệ thống, Xây dựng hệ thống, Kiểm tra, Thực hiện"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 12,
+    "cau_hoi": "Đâu không phải là công cụ tạo website thương mại điện tử?",
+    "options": [
+      "A. Magento",
+      "B. WooCommerce",
+      "C. nopCommerce",
+      "D. Hadoop"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 13,
+    "cau_hoi": "Quản trị chương trình ưu đãi về giá trong website bán hàng B2C thường quản trị về",
+    "options": [
+      "A. Chương trình tiện ích cho bán hàng",
+      "B. Mẫu mã sản phẩm",
+      "C. Nhóm khách hàng",
+      "D. Chương trình khuyến mãi, mã giảm giá"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 14,
+    "cau_hoi": "Một CMS của website bán hàng B2C thường phải có các chức năng quản trị cơ bản sau",
+    "options": [
+      "A. Sản phẩm, danh mục sản phẩm, đơn hàng, khách hàng",
+      "B. Sản phẩm, giá, địa điểm, nhân sự",
+      "C. Ngân sách, nhân sự, khách hàng",
+      "D. Sản phẩm, các chương trình marketing, lương cán bộ"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 15,
+    "cau_hoi": "Chỉ ra yếu tố quan trọng nhất đối với một website?",
+    "options": [
+      "A. Mua tên miền và dịch vụ hosting",
+      "B. Tổ chức các nội dung website",
+      "C. Thiết kế website",
+      "D. Bảo trì và cập nhật thông tin"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 16,
+    "cau_hoi": "Xây dựng và khởi động website bán lẻ gồm các bước",
+    "options": [
+      "A. Thuê thiết kế, đăng bài, quản trị",
+      "B. Lập kế hoạch; Triển khai tổ chức các hoạt động như: thu thập và tìm kiếm thông tin, khai thác, xử lý thông tin và các yếu tố bên ngoài, chọn mô hình phù hợp; Xây dựng website; Duy trì và phát triển website.",
+      "C. Mua website theo mẫu có sẵn, dùng thử nghiệm, sửa đổi, đăng bài, bán hàng",
+      "D. Sử dụng website giới thiệu về doanh nghiệp, bổ sung các chức năng đăng bài về các sản phẩm, dịch vụ"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 17,
+    "cau_hoi": "Đâu KHÔNG phải lợi ích của một CRM",
+    "options": [
+      "A. Cung cấp cho khách hàng các dịch vụ tốt hơn, nâng cao hiệu quả của trung tâm hỗ trợ khách hàng",
+      "B. Trợ giúp nhân viên bán hàng thực hiện đơn hàng một cách nhanh nhất, đơn giản hóa tiến trình tiếp thị và bán hàng",
+      "C. Quản lý tồn kho và hỗ trợ giải quyết các vấn đề vận chuyển",
+      "D. Phát hiện các khách hàng mới, tăng doanh thu từ khách hàng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 18,
+    "cau_hoi": "Trong các website B2C cần phải có các chức năng nào sau đây để quản trị bán lẻ điện tử được hiệu quả",
+    "options": [
+      "A. Quản lý: mặt hàng, đơn hàng, khách hàng, chiến dịch khuyến mãi/giảm giá, kết nối nhà vận chuyển, kết nối dịch vụ thanh toán",
+      "B. Quản lý: nhân sự, chấm công, lương thưởng của nhân viên",
+      "C. Quản lý: danh mục hàng hóa, hệ thống kho",
+      "D. Quản lý danh sách khách hàng, đối tác cung ứng sản phẩm/dịch vụ"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 19,
+    "cau_hoi": "Trong quản trị website B2C, thông tin khách hàng cho việc quản lý đơn hàng, quản lý quan hệ khách hàng được lấy",
+    "options": [
+      "A. Khi khách hàng nhập thông tin để mua hàng hoặc do nhân viên của doanh nghiệp bán hàng cập nhật đơn hàng",
+      "B. Khi thực hiện các chiến dịch marketing",
+      "C. Khi thực hiện các cuộc khảo sát về chất lượng hàng hóa/dịch vụ",
+      "D. Khi khách hàng tham gia các sự kiện giới thiệu sản phẩm do doanh nghiệp tổ chức"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 20,
+    "cau_hoi": "Trong quản trị bán lẻ điện tử, doanh nghiệp bán hàng cần quan tâm tới các yếu tố chính sau",
+    "options": [
+      "A. Chủng loại hàng hóa/dịch vụ, hàng hóa/dịch vụ, đơn hàng, khách hàng, vận chuyển, doanh thu, thanh toán, marketing, dự trữ đơn hàng",
+      "B. Các nghiên cứu về cải tiến sản phẩm của nhà sản xuất, tình trạng hoạt động của các nhà cung ứng hàng hóa/dịch vụ",
+      "C. Các vấn đề hiện tại của xã hội, xu thế và nhu cầu của người tiêu dùng",
+      "D. Quản lý nhân viên của doanh nghiệp, sự gia tăng về đối thủ cạnh tranh."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 21,
+    "cau_hoi": "Hậu cần ngược KHÔNG bao gồm yếu tố nào dưới đây",
+    "options": [
+      "A. Trả lại: một số hàng hóa luôn được trả lại cho người bán; hàng hóa được phân phối sai hoặc chưa được phân phối.",
+      "B. Hàng hóa bị hư hỏng: Hàng hóa bị hư hỏng được khách hàng hoặc nhà cung cấp dịch vụ vận chuyển trả lại.",
+      "C. Hàng hóa bị trục trặc, lỗi",
+      "D. Chuyển hàng hóa từ kho này sang kho khác của doanh nghiệp"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 22,
+    "cau_hoi": "Các bước xử lý đơn hàng trong thương mại điện tử B2C là",
+    "options": [
+      "A. Bổ sung thông tin cho đơn hàng mới nhận được, Chỉnh sửa thông tin khách hàng, Liên hệ với khách mua hàng về đơn đặt hàng, Xác thực đơn hàng",
+      "B. Xác thực đơn hàng, xác định phương thức vận chuyển và thanh toán",
+      "C. Liên hệ với khách hàng về đơn hàng, xác thực đơn hàng, thanh toán",
+      "D. Gửi email cho khách hàng, xác nhận thanh toán, giao hàng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 23,
+    "cau_hoi": "Quản lý dự trữ doanh nghiệp là thực hiện những công việc dưới đây, NGOẠI TRỪ",
+    "options": [
+      "A. Nhận hàng, lưu giữ",
+      "B. Kiểm tra hàng, ghi sổ",
+      "C. Sắp xếp, đặt mua hàng",
+      "D. Tìm kiếm những sản phẩm mới để bán"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 24,
+    "cau_hoi": "Đâu KHÔNG phải là yêu cầu thiết kế website B2C",
+    "options": [
+      "A. Cung cấp đầy đủ tiện ích đặt hàng, tiện ích thanh toán trực tuyến",
+      "B. Giao diện đẹp, thiết kế chuyên nghiệp, phép hiển thị trên di động",
+      "C. Có nhiều thông tin về các bản tin thời sự trong ngày.",
+      "D. Liên kết bán hàng tối đa qua các mạng xã hội"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 25,
+    "cau_hoi": "Đặc trưng nào sau đây KHÔNG phải là đặc trưng của hàng hóa bán lẻ trực tuyến",
+    "options": [
+      "A. Hàng hóa có thương hiệu được thừa nhận rộng rãi.",
+      "B. Hàng hóa được bảo hành bởi những người bán hàng được tin cậy cao hoặc nổi tiếng.",
+      "C. Hàng hóa là thực phẩm nhưng không được bao gói",
+      "D. Sản phẩm số hóa (phần mềm, nhạc, video...)."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 26,
+    "cau_hoi": "Bán lẻ online",
+    "options": [
+      "A. Là việc bán hàng hóa và dịch vụ thông qua Internet và các kênh điện tử khác đến người tiêu dùng cá nhân và hộ gia đình",
+      "B. Là các công ty bán hàng hóa và dịch cho nhau thông qua Internet",
+      "C. Là việc luân chuyển hàng hóa giữa các chi nhánh của công ty",
+      "D. Là việc tổ chức các cửa hàng bán lẻ tại các trung tâm thành phố"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 27,
+    "cau_hoi": "Để quản trị website thương mại điện tử, phía chủ doanh nghiệp phải đăng nhập với tài khoản cụ thể và",
+    "options": [
+      "A. Giao diện khi đăng nhập để quản trị thường khác với giao diện website mà khách hàng ghé thăm",
+      "B. Giao diện khi đăng nhập để quản trị thường giống hệt với giao diện website mà khách hàng ghé thăm",
+      "C. Người quản trị website phải biết kiến thức chuyên sâu về công nghệ thông tin, cơ sở dữ liệu và lập trình",
+      "D. Người quản trị website phải biết kiến thức chuyên sâu về phần cứng máy tính, cấu hình các thiết bị mạng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 28,
+    "cau_hoi": "Website thương mại điện tử cho phép khách hàng lựa chọn, mua sản phẩm, thanh toán cần có chức năng dưới đây, ngoại trừ",
+    "options": [
+      "A. Tìm kiếm sản phẩm, giỏ hàng",
+      "B. Thanh toán: xác nhận phương thức thanh toán",
+      "C. Hỗ trợ khách hàng cập nhật các thông tin cá nhân người nhận hàng: địa chỉ nhận hàng, hoá đơn, họ tên người nhận,...",
+      "D. Liên kết tới các website bán hàng hoá, sản phẩm tương tự."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 29,
+    "cau_hoi": "Để xây dựng website thương mại điện tử, doanh nghiệp cần phải quan tâm tới các yếu tố sau đây, ngoại trừ",
+    "options": [
+      "A. Đối thủ cạnh tranh",
+      "B. Chiến lược, mục tiêu của doanh nghiệp",
+      "C. Nội dung, trình bày và các chức năng trên website",
+      "D. Máy tính của doanh nghiệp có đủ mạnh để chạy thử website không."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 30,
+    "cau_hoi": "Để website thương mại điện tử được hoàn thiện và phát triển tốt hơn, doanh nghiệp cần phải bổ sung",
+    "options": [
+      "A. Ứng dụng di động hỗ trợ việc đặt hàng, thanh toán",
+      "B. Nhiều hình ảnh động hấp dẫn trên website",
+      "C. Nhiều mục tin tức, đăng bài cho khách hàng",
+      "D. Mục thảo luận về các chủ đề khác nhau trên website cho khách hàng."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 31,
+    "cau_hoi": "Máy chủ ứng dụng website thương mại điện tử là",
+    "options": [
+      "A. Máy chủ quản lý tên miền và hỗ trợ cấu hình tên miền trỏ đến các IP tương ứng với website",
+      "B. Máy chủ chứa các tài liệu, cơ sở dữ liệu nội bộ của doanh nghiệp",
+      "C. Máy chủ được cài các chương trình phần mềm cung cấp chức năng kinh doanh cụ thể cần có của một trang web",
+      "D. Máy chủ chứa các dịch vụ đám mây hỗ trợ cho các cá nhân, tổ chức thuê dịch vụ này."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 32,
+    "cau_hoi": "Các bước xây dựng ứng dụng TMĐT theo cách tiếp cận hệ thống",
+    "options": [
+      "A. Thuê website theo mẫu của đối thủ -> Chuẩn bị đội ngũ IT -> Đăng ký -> triển khai hệ thống -> Kiểm tra hệ thống -> Thực hiện và bảo trì",
+      "B. Lên kế hoạch -> Phân tích hệ thống -> Thiết kế hệ thống -> Xây dựng hệ thống -> Kiểm tra hệ thống -> Thực hiện và bảo trì -> Tối ưu hoá hiệu suất",
+      "C. Thuê website theo mẫu đã phân tích -> Chuẩn bị đội ngũ IT -> Đăng ký -> triển khai hệ thống -> Kiểm tra hệ thống -> Thực hiện và bảo trì",
+      "D. Thuê website theo mẫu của đối thủ -> Đăng ký -> triển khai hệ thống -> Kiểm tra hệ thống -> Thực hiện và bảo trì -> Tối ưu hoá hiệu suất"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 33,
+    "cau_hoi": "Văn bản sau khi được mã hóa được gọi là gì?",
+    "options": [
+      "A. Bản mã",
+      "B. Khóa công khai",
+      "C. Mật mã đối xứng",
+      "D. Chứng chỉ"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 34,
+    "cau_hoi": "Nếu muốn ký một tài liệu sau đó gửi đến một người khác, khóa nào phải được sử dụng",
+    "options": [
+      "A. Khóa công khai của người gửi",
+      "B. Khóa công khai của người nhận",
+      "C. Khóa bí mật của người gửi",
+      "D. Khóa bí mật của người nhận"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 35,
+    "cau_hoi": "Tác hại của Virus máy tính là gì?",
+    "options": [
+      "A. Tiêu tốn tài nguyên hệ thống",
+      "B. Phá hủy hoặc đánh cắp dữ liệu",
+      "C. Gây khó chịu cho người dùng",
+      "D. Cả 3 phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 36,
+    "cau_hoi": "Virus máy tính là gì?",
+    "options": [
+      "A. Một loại bệnh có thể lây lan cho con người khi truy cập Internet",
+      "B. Một chương trình hay đoạn chương trình có khả năng tự nhân bản hay sao chép chính nó từ đối tượng lây nhiễm này sang đối tượng lây nhiễm khác",
+      "C. Một người truy cập vào máy tính của người khác để sao chép các tập tin một cách không hợp lệ",
+      "D. Phần mềm sao chép dữ liệu trái phép."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 37,
+    "cau_hoi": "Thông tin bí mật về tài khoản cá nhân bị đánh cắp khi tham gia giao dịch TMĐT, gặp phải các website giả mạo hoặc bị tin tặc tấn công. Đây là rủi ro thuộc nhóm nào?",
+    "options": [
+      "A. Nhóm rủi ro dữ liệu",
+      "B. Nhóm rủi ro về công nghệ",
+      "C. Nhóm rủi ro về thủ tục quy trình giao dịch của tổ chức",
+      "D. Nhóm rủi ro về luật pháp và các tiêu chuẩn công nghiệp"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 38,
+    "cau_hoi": "Kẻ trộm trên mạng (sniffer) sử dụng các phần mềm nhằm lấy cắp các thông tin có giá trị như thư điện tử, dữ liệu kinh doanh của các doanh nghiệp, các báo cáo mật... Đây là rủi ro thuộc nhóm nào?",
+    "options": [
+      "A. Nhóm rủi ro dữ liệu",
+      "B. Nhóm rủi ro về công nghệ",
+      "C. Nhóm rủi ro về thủ tục quy trình giao dịch của tổ chức",
+      "D. Nhóm rủi ro về luật pháp và các tiêu chuẩn công nghiệp"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 39,
+    "cau_hoi": "Đảm bảo an toàn thông tin bằng cách",
+    "options": [
+      "A. Sử dụng phương pháp mã hóa",
+      "B. Sử dụng tường lửa",
+      "C. Phân quyền truy cập thông tin",
+      "D. Cả 3 phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 40,
+    "cau_hoi": "Bộ lọc gói thực hiện chức năng nào ?",
+    "options": [
+      "A. Ngăn chặn các gói trái phép đi vào từ mạng bên ngoài",
+      "B. Cho phép tất cả các gói rời mạng",
+      "C. Cho phép tất cả các gói đi vào mạng",
+      "D. Loại trừ sự xung đột trong mạng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 41,
+    "cau_hoi": "Chữ ký số được sử dụng cho mục đích gì?",
+    "options": [
+      "A. Để bảo mật tài liệu sao cho người ngoài không đọc được",
+      "B. Để kiểm tra định danh người gửi",
+      "C. Cung cấp chứng chỉ",
+      "D. Thu hồi một chứng chỉ"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 42,
+    "cau_hoi": "Ở hệ mật mã nào người gửi và người nhận thông điệp sử dụng các khóa khác nhau khi mã hóa và giải mã ?",
+    "options": [
+      "A. Skipjack",
+      "B. Blowfish",
+      "C. Không đối xứng",
+      "D. Đối xứng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 43,
+    "cau_hoi": "Ở hệ mật mã nào người gửi và người nhận thông điệp sử dụng cùng một khóa mã khi mã hóa và giải mã ?",
+    "options": [
+      "A. Không đối xứng",
+      "B. Đối xứng",
+      "C. RSA",
+      "D. Diffie-Hellman"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 44,
+    "cau_hoi": "Thiết bị nào sử dụng bộ lọc gói và các quy tắc truy cập để kiểm soát truy cập đến các mạng riêng từ các mạng công cộng, như là Internet ?",
+    "options": [
+      "A. Điểm truy cập không dây",
+      "B. Router",
+      "C. Tường lửa",
+      "D. Switch"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 45,
+    "cau_hoi": "Bộ lọc địa chỉ MAC được định nghĩa như",
+    "options": [
+      "A. Tường lửa cá nhân",
+      "B. Ngăn chặn truy cập từ một địa chỉ MAC nhất định.",
+      "C. Được phép truy cập đến một địa chỉ MAC nhất định.",
+      "D. Tất cả đều đúng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 46,
+    "cau_hoi": "Phương pháp thông tin truy cập từ xa nào được xem như kết nối điển hình đến Internet mọi lúc, làm gia tăng rủi ro bảo mật do luôn mở đối với mọi cuộc tấn công?",
+    "options": [
+      "A. Cable modem & DSL",
+      "B. Dial-up",
+      "C. Wireless",
+      "D. SSH"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 47,
+    "cau_hoi": "Các mật khẩu nào sau đây là khó phá nhất đối với một hacker ?",
+    "options": [
+      "A. password83",
+      "B. reception",
+      "C. !$aLtNb83",
+      "D. LaT3r"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 48,
+    "cau_hoi": "Cách nào sau đây là tốt nhất để chống lại điểm yếu bảo mật trong phần mềm Hệ điều hành ?",
+    "options": [
+      "A. Cài đặt bản service pack mới nhất",
+      "B. Cài đặt lại Hệ điều hành thông dụng",
+      "C. Sao lưu hệ thống thường xuyên",
+      "D. Shutdown hệ thống khi không sử dụng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 49,
+    "cau_hoi": "Các loại khoá mật mã nào sau đây dễ bị crack nhất ?",
+    "options": [
+      "A. 128 bit",
+      "B. 32 bit",
+      "C. 256 bit",
+      "D. 64 bit"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 50,
+    "cau_hoi": "Chiều dài tối thiểu của mật khẩu cần phải là",
+    "options": [
+      "A. 12 đến 15 ký tự",
+      "B. 3 đến 5 ký tự",
+      "C. 8 ký tự",
+      "D. 1 đến 3 ký tự"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 51,
+    "cau_hoi": "Chính sách tài khoản nào nên được thiết lập để ngăn chặn các cuộc tấn công ác ý vào tài khoản của người dùng?",
+    "options": [
+      "A. Hạn chế thời gian",
+      "B. Ngày hết hạn tài khoản",
+      "C. Giới hạn số lần đăng nhập",
+      "D. Vô hiệu hóa tài khoản không dùng đến"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 52,
+    "cau_hoi": "Quyền truy cập nào cho phép ta hiệu chỉnh thuộc tính của một tập tin?",
+    "options": [
+      "A. Hiệu chỉnh (Modify)",
+      "B. Sao chép (Copy)",
+      "C. Biên tập (Edit)",
+      "D. Đọc (Read)"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 53,
+    "cau_hoi": "Loại mã độc nào khi máy tính mới lây nhiễm thì phát hiện được ngay?",
+    "options": [
+      "A. Bom logic",
+      "B. Keylogger",
+      "C. Worm",
+      "D. Spyware"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 54,
+    "cau_hoi": "Các tập tin nào sau đây có khả năng chứa virus nhất ?",
+    "options": [
+      "A. qlsv.dat",
+      "B. anhnen.jpeg",
+      "C. ghichu.txt",
+      "D. anh1.gif.exe"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 55,
+    "cau_hoi": "Mã khóa công khai",
+    "options": [
+      "A. Dùng 1 khóa để mã hóa và 1 khóa để giải mã",
+      "B. Có thể dùng khóa public để mã hóa",
+      "C. A và B đều đúng",
+      "D. A và B đều sai"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 56,
+    "cau_hoi": "Mục nào không là tấn công chủ động",
+    "options": [
+      "A. Tấn công nghe lén (eavesdropping)",
+      "B. Tấn công từ chối dịch vụ",
+      "C. Tấn công replay",
+      "D. Tấn công giả mạo (masquerade)"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 57,
+    "cau_hoi": "Loại mã nguồn độc hại nào có thể được cài đặt song không gây tác hại cho đến khi một hoạt động nào đó được kích hoạt ?",
+    "options": [
+      "A. Sâu",
+      "B. Trojan horse",
+      "C. Logic bomb",
+      "D. Stealth virus"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 58,
+    "cau_hoi": "RSA là giải thuật",
+    "options": [
+      "A. Mã công khai",
+      "B. Là tên của một tổ chức quốc tế về mã hóa",
+      "C. Mã khóa riêng",
+      "D. Tất cả đều sai"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 59,
+    "cau_hoi": "Tấn công từ chối dịch vụ là dạng tấn công",
+    "options": [
+      "A. Nhằm vào cơ sở dữ liệu",
+      "B. Giả mạo một tổ chức uy tín để lừa khách hàng",
+      "C. Tạo ra một lượng truy cập khổng lồ tới website tại một thời điểm",
+      "D. Mã hoá dữ liệu"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 60,
+    "cau_hoi": "Tường lửa (Firewall) có tác dụng gì?",
+    "options": [
+      "A. Ngăn chặn tấn công mạng từ bên ngoài vào hệ thống",
+      "B. Mã hoá dữ liệu trong hệ thống để tránh bị lộ",
+      "C. Xoá dữ liệu khi hệ thống bị tấn công",
+      "D. Chặn tất cả các truy cập vào hệ thống"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 61,
+    "cau_hoi": "Phương pháp nào nên được sử dụng để bảo vệ tài khoản cá nhân (Facebook, Email…) khỏi bị mất?",
+    "options": [
+      "A. Cài đặt tường lửa",
+      "B. Đặt mật khẩu hai lớp",
+      "C. Sử dụng mạng riêng ảo",
+      "D. Sử dụng chứng chỉ SSL"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 62,
+    "cau_hoi": "Sự khác biệt chính giữa hình thức tấn công DoS và DDoS là gì?",
+    "options": [
+      "A. Mục đích tấn công",
+      "B. Hình thức tấn công",
+      "C. Số lượng hệ thống máy tính được huy động tấn công",
+      "D. Tất cả các đáp án đều đúng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 63,
+    "cau_hoi": "Website thương mại điện tử X bị tin tặc tấn công và lấy cắp toàn bộ thông tin khách hàng, đây là loại rủi ro nào?",
+    "options": [
+      "A. Rủi ro về dữ liệu",
+      "B. Rủi ro về công nghệ",
+      "C. Rủi ro về quy trình giao dịch",
+      "D. Rủi ro về luật pháp và tiêu chuẩn công nghiệp"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 64,
+    "cau_hoi": "Ransomware Wanna Cry đã tấn công tống tiền các Website của doanh nghiệp Việt Nam và nhiều quốc gia trên thế giới bằng cách thức nào?",
+    "options": [
+      "A. Mã hoá dữ liệu",
+      "B. Đánh cắp dữ liệu",
+      "C. Đánh sập website",
+      "D. Lấy cắp thông tin khách hàng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 65,
+    "cau_hoi": "Yếu tố nào không liên quan đến việc đảm bảo an toàn cho hệ thống mạng?",
+    "options": [
+      "A. Tường lửa (Firewall)",
+      "B. https://",
+      "C. RAM",
+      "D. Mạng riêng ảo"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 66,
+    "cau_hoi": "Sự khác biệt giữa Virus và Sâu máy tính ở điểm nào?",
+    "options": [
+      "A. Khả năng tự nhân bản",
+      "B. Khả năng tự phát tán",
+      "C. Đe doạ khả năng hoạt động của hệ thống",
+      "D. Tất cả các đáp án đều sai"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 67,
+    "cau_hoi": "Hình thức nào không phải là hình thức tấn công phổ biến trong Thương mại điện tử?",
+    "options": [
+      "A. Mã độc",
+      "B. Trojan",
+      "C. Từ chối dịch vụ",
+      "D. Hack Facebook"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 68,
+    "cau_hoi": "Những nguy cơ nào có thể bị tấn công mạng trong Thương mại điện tử?",
+    "options": [
+      "A. Website, hệ thống mạng có lỗ hổng bảo mật",
+      "B. Hệ thống chứa các thông tin quan trọng, có giá trị",
+      "C. Sự cạnh tranh không lành mạnh của các đối thủ",
+      "D. Tất cả các đáp án đều đúng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 69,
+    "cau_hoi": "Các hacker tấn công mạng với mục đích mua vui, thích nổ và tò mò khám phá an ninh mạng thường được gọi là gì?",
+    "options": [
+      "A. Hacker mũ trắng",
+      "B. Hacker mũ đen",
+      "C. Script Kiddie",
+      "D. Newbie (tân binh)"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 70,
+    "cau_hoi": "Keylogger là",
+    "options": [
+      "A. Một phần mềm phát hiện các phím bị lỗi trên bàn phím và gợi ý cách khắc phục lỗi đó",
+      "B. Một phần mềm nhỏ gọn - hoặc đôi lúc nguy hiểm hơn thậm chí là một thiết bị phần cứng - với khả năng ghi lại mọi phím bấm mà người dùng đã nhấn trên bàn phím",
+      "C. Phần mềm bàn phím ảo giúp người dùng sử dụng thay thế khi bàn phím cứng bị lỗi hoặc không sử dụng được",
+      "D. Là trang web cung cấp các thủ thuật về bàn phím và hỗ trợ các phần mềm tiện ích sử dụng cho bàn phím"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 71,
+    "cau_hoi": "Đâu không phải là hình thức tấn công mạng thương mại điện tử",
+    "options": [
+      "A. Tấn công DoS (Denial of Service - từ chối dịch vụ)",
+      "B. Tấn công DDoS (Distributed Denial of Service - từ chối dịch vụ phân tán)",
+      "C. Phishing - Tấn công giả mạo",
+      "D. Sử dụng tờ rơi làm xấu đi hình ảnh của doanh nghiệp"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 72,
+    "cau_hoi": "Quyền truy cập nào cho phép ta lưu giữ một tập tin?",
+    "options": [
+      "A. Đọc (Read)",
+      "B. Sao chép (Copy)",
+      "C. Hiệu chỉnh (Modify)",
+      "D. Ghi (Write)"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 73,
+    "cau_hoi": "Nên cài mức truy cập mặc định trên máy chủ là mức nào sau đây?",
+    "options": [
+      "A. Full access",
+      "B. No access",
+      "C. Read access",
+      "D. Write access"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 74,
+    "cau_hoi": "Phần mềm diệt virus là",
+    "options": [
+      "A. Phần mềm hệ thống",
+      "B. Phần mềm công cụ",
+      "C. Phần mềm ứng dụng",
+      "D. Phần mềm tiện ích"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 75,
+    "cau_hoi": "Đâu là hành vi giả mạo website",
+    "options": [
+      "A. Là các ứng dụng này thường chứa phần mềm quảng cáo và các chương trình không mong muốn khác, đi kèm với các ứng dụng mà người dùng tải từ Internet.",
+      "B. Lợi dụng thông tin liên lạc mạng máy tính, điện thoại thông minh hoặc một thiết bị được kết nối khác không bảo mật để truy cập nhằm xem nội dung dữ liệu khi nó được gửi hoặc nhận bởi người.",
+      "C. Làm các máy chủ phải thực hiện liên tục các yêu cầu xử lý với nhiều phép tính toán và xử lý phức tạp khiến cho máy chủ không phản hồi các yêu cầu từ phía client",
+      "D. Hành vi lập website sử dụng tên; hình ảnh và địa chỉ của cá nhân, tổ chức; nhằm mục đích mạo danh cá nhân, tổ chức; làm cho người dùng Internet nhầm lẫn trong việc tiếp nhận thông tin, giao dịch"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 76,
+    "cau_hoi": "Đâu là hình thức nghe lén thông tin",
+    "options": [
+      "A. Là các ứng dụng này thường chứa phần mềm quảng cáo và các chương trình không mong muốn khác, đi kèm với các ứng dụng mà người dùng tải từ Internet.",
+      "B. Lợi dụng thông tin liên lạc mạng máy tính, điện thoại thông minh hoặc một thiết bị được kết nối khác không bảo mật để truy cập nhằm xem nội dung dữ liệu khi nó được gửi hoặc nhận bởi người.",
+      "C. Làm các máy chủ phải thực hiện liên tục các yêu cầu xử lý với nhiều phép tính toán và xử lý phức tạp khiến cho máy chủ không phản hồi các yêu cầu từ phía client",
+      "D. Hành vi lập website sử dụng tên; hình ảnh và địa chỉ của cá nhân, tổ chức; nhằm mục đích mạo danh cá nhân, tổ chức; làm cho người dùng Internet nhầm lẫn trong việc tiếp nhận thông tin, giao dịch"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 77,
+    "cau_hoi": "Đâu không phải là mục đích của tấn công DOS",
+    "options": [
+      "A. Chiếm băng thông mạng và làm hệ thống mạng bị ngập (flood), khi đó hệ thống mạng sẽ không có khả năng đáp ứng những dịch vụ khác cho người dùng bình thường.",
+      "B. Làm ngắt kết nối giữa hai máy, và ngăn chặn quá trình truy cập vào dịch vụ, ngăn chặn những người dùng cụ thể vào một dịch vụ nào đó",
+      "C. Làm các máy chủ phải thực hiện liên tục các yêu cầu xử lý với nhiều phép tính toán và xử lý phức tạp khiến cho máy chủ không phản hồi các yêu cầu từ phía client",
+      "D. Chiếm đoạt và phá hoại dữ liệu trên máy chủ"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 78,
+    "cau_hoi": "Yếu tố nào KHÔNG thuộc quy trình xác nhận chữ ký số",
+    "options": [
+      "A. Thông điệp nhận được",
+      "B. Khoá bí mật",
+      "C. Bản tóm lược của thông điệp",
+      "D. Kết quả so sánh hai bản tóm lược"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 79,
+    "cau_hoi": "Yếu tố nào KHÔNG thuộc quy trình tạo lập chữ ký số",
+    "options": [
+      "A. Thông điệp gốc",
+      "B. Bản tóm lược của thông điệp",
+      "C. Khóa công cộng",
+      "D. Chữ ký điện tử"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 80,
+    "cau_hoi": "Để thực hiện các giao dịch điện tử (B2B) các bên cần có bằng chứng đảm bảo chữ ký trong hợp đồng điện tử chính là của bên đối tác mình đang tiến hành giao dịch. Để đảm bảo như vậy cần",
+    "options": [
+      "A. Có cơ quan quản lý nhà nước đảm bảo",
+      "B. Có tổ chức quốc tế có uy tín đảm bảo",
+      "C. Có ngân hàng lớn, có uy tín, tiềm lực tài chính lớn đảm bảo",
+      "D. Có tổ chức trung gian, có uy tín, có khả năng tài chính đảm bảo"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 81,
+    "cau_hoi": "\"Việc chứng thực một thông điệp điện tử bằng ............ là để cho người nhận thông điệp đó hay bên thứ ba biết được nguồn gốc của thông điệp cũng như sự đồng ý của bên đưa ra thông điệp đó\"",
+    "options": [
+      "A. Mã khoá bí mật",
+      "B. Mã khoá công cộng",
+      "C. Chữ ký điện tử",
+      "D. Cơ quan chứng thực"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 82,
+    "cau_hoi": "Thiết bị nào sử dụng bộ lọc gói và các quy tắc truy cập để kiểm soát truy cập đến các mạng riêng từ các mạng công cộng như là internet",
+    "options": [
+      "A. Điểm truy cập không dây",
+      "B. Router",
+      "C. Tường lửa",
+      "D. Switch"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 83,
+    "cau_hoi": "Sâu máy tính và các virus khác phát tán như thế nào?",
+    "options": [
+      "A. Tự động lan và lây nhiễm giữa các hệ thống",
+      "B. Phát tán qua các phần đính kèm với thư điện tử",
+      "C. Gần như không thể phát tán trừ khi bạn mở hoặc chạy một chương trình bị nhiễm",
+      "D. Phát tán qua nội dung thư điện tử"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 84,
+    "cau_hoi": "Để thực hiện cuộc tấn công Trojan-Backdoor. Hacker sẽ thực hiện",
+    "options": [
+      "A. Trojan Server được cài trên máy nạn nhân - Hacker điều khiển bằng Trojan Client",
+      "B. Hacker dùng Trojan Client, tấn công vào máy nạn nhân qua các port nhận được từ kỹ thuật Scanning",
+      "C. Hacker dùng Trojan Server, tấn công vào máy nạn nhân qua các port nhận được từ kỹ thuật Scanning",
+      "D. Trojan Client được cài trên máy nạn nhân - Hacker điều khiển bằng Trojan Server"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 85,
+    "cau_hoi": "Khi một Hacker cố gắng tấn công một máy chủ thông qua internet, hình thức đó được biết đến như loại tấn công nào?",
+    "options": [
+      "A. Tấn công từ xa",
+      "B. Truy cập vật lý",
+      "C. Truy cập địa phương.",
+      "D. Tấn công nội bộ"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 86,
+    "cau_hoi": "Ứng dụng không mong muốn là",
+    "options": [
+      "A. Là các tập tin tạm thời được tạo ra khi người dùng chạy các chương trình ứng dụng trên máy tính",
+      "B. Là một chương trình được bí mật chèn vào hệ thống mạng nhằm thực hiện các hành vi phá hoại, đánh cắp thông tin, làm gián đoạn hệ thống hoặc gây tổn hại tới tính bí mật, tính toàn vẹn và tính sẵn sàng của máy tính nạn nhân",
+      "C. Là các ứng dụng này thường chứa phần mềm quảng cáo và các chương trình không mong muốn khác, đi kèm với các ứng dụng mà người dùng tải từ Internet.",
+      "D. Là các chương trình ứng dụng dư thừa trên máy tính đã được cài từ trước mà người dùng không sử dụng đến"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 87,
+    "cau_hoi": "Mã độc là",
+    "options": [
+      "A. Là các tập tin tạm thời được tạo ra khi người dùng chạy các chương trình ứng dụng trên máy tính",
+      "B. Là một chương trình được bí mật chèn vào hệ thống mạng nhằm thực hiện các hành vi phá hoại, đánh cắp thông tin, làm gián đoạn hệ thống hoặc gây tổn hại tới tính bí mật, tính toàn vẹn và tính sẵn sàng của máy tính nạn nhân",
+      "C. Là các ứng dụng này thường chứa phần mềm quảng cáo và các chương trình không mong muốn khác, đi kèm với các ứng dụng mà người dùng tải từ Internet.",
+      "D. Là các chương trình ứng dụng dư thừa trên máy tính đã được cài từ trước mà người dùng không sử dụng đến"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 88,
+    "cau_hoi": "Phương pháp lập kế hoạch dài hạn, hướng tới tương lai với mục tiêu cơ bản là đạt được lợi thế cạnh tranh bền vững.",
+    "options": [
+      "A. Kế hoạch Tiếp thị",
+      "B. Quảng cáo",
+      "C. Chiến lược tiếp thị",
+      "D. Tiếp thị"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 89,
+    "cau_hoi": "Chiến thuật kỹ thuật số nào sau đây phù hợp hơn để cải thiện thương hiệu?",
+    "options": [
+      "A. Thư điện tử quảng cáo",
+      "B. Quảng cáo trên trang Tìm kiếm",
+      "C. Tối ưu hóa Công cụ Tìm kiếm (SEO)",
+      "D. Tiếp thị Video"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 90,
+    "cau_hoi": "Quảng cáo diễn ra ở giai đoạn nào của vòng đời sản phẩm?",
+    "options": [
+      "A. Sự suy giảm",
+      "B. Trưởng thành",
+      "C. Giới thiệu",
+      "D. Sự phát triển"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 91,
+    "cau_hoi": "Thị trường mục tiêu có thể được mô tả là",
+    "options": [
+      "A. Nhóm khách hàng mà doanh nghiệp tìm cách thu hút",
+      "B. Hướng thị trường đang đi",
+      "C. Cách một doanh nghiệp thu hút khách hàng của mình",
+      "D. mẫu thị trường"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 92,
+    "cau_hoi": "Công cụ khảo sát có thể ở dạng",
+    "options": [
+      "A. Bảng câu hỏi giấy",
+      "B. Phỏng vấn trực tiếp",
+      "C. Trực tuyến (khi khảo sát, biểu mẫu google)",
+      "D. Tất cả những điều trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 93,
+    "cau_hoi": "Thói quen của những người có nhiều khả năng quan tâm đến sản phẩm hoặc dịch vụ của bạn là",
+    "options": [
+      "A. Thị trường / đối tượng mục tiêu",
+      "B. phân khúc thị trường",
+      "C. marketing",
+      "D. Nhận biết thương hiệu"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 94,
+    "cau_hoi": "Sau đây là các tính năng mà GOOGLE có thể giúp bán hàng trực tuyến, ngoại trừ",
+    "options": [
+      "A. Google Keyword Planner",
+      "B. Google Trend",
+      "C. Google Suggestion",
+      "D. Google Watch"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 95,
+    "cau_hoi": "Tài liệu hoặc kế hoạch chi tiết toàn diện phác thảo các nỗ lực quảng cáo và tiếp thị cho năm tới.",
+    "options": [
+      "A. Chiến lược tiếp thị",
+      "B. Kế hoạch tiếp thị",
+      "C. Nghiên cứu thị trường",
+      "D. Kiếm thử sản phẩm"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 96,
+    "cau_hoi": "Quy trình thu thập, phân tích và diễn giải thông tin về thị trường, sản phẩm hoặc dịch vụ được chào bán trên thị trường, về khách hàng trong quá khứ, hiện tại và khách hàng tiềm năng cho sản phẩm hoặc dịch vụ.",
+    "options": [
+      "A. Kế hoạch tiếp thị",
+      "B. Chiến lược tiếp thị",
+      "C. Nghiên cứu thị trường",
+      "D. Kiếm thử sản phẩm"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 97,
+    "cau_hoi": "Theo bạn một phụ huynh đang có con cần học online sẽ KHÔNG có xu hướng nào sau đây?",
+    "options": [
+      "A. Tìm kiếm thông tin trên Google",
+      "B. Tìm đến các trung tâm có ít đánh giá",
+      "C. Tin tưởng bạn bè đã sử dụng dịch vụ",
+      "D. Xem các review của trang"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 98,
+    "cau_hoi": "........................ là một câu nói đặc biệt được ghép từ một vài từ giúp xác định công ty hoặc thương hiệu.",
+    "options": [
+      "A. logo",
+      "B. slogan",
+      "C. banner",
+      "D. phiếu mua hàng"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 99,
+    "cau_hoi": "........................ là những người có lượng người theo dõi trên mạng xã hội lớn.",
+    "options": [
+      "A. Người có ảnh hưởng",
+      "B. Nhà đầu tư",
+      "C. Người đi vay",
+      "D. Nhân viên ngân hàng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 100,
+    "cau_hoi": "Hành động mua lặp đi lặp lại cùng một thương hiệu được gọi là ...",
+    "options": [
+      "A. chiến dịch quảng cáo",
+      "B. người mua tiềm năng",
+      "C. Thói quen mua sắm",
+      "D. hình ảnh công ty"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 101,
+    "cau_hoi": "Tiếp thị ...................... đề cập đến kế hoạch tổng thể của doanh nghiệp để tiếp cận người tiêu dùng tiềm năng.",
+    "options": [
+      "A. Chiến lược (strategy)",
+      "B. Địa điểm (place)",
+      "C. Giá (price)",
+      "D. Khuyến mãi (promotion)"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 102,
+    "cau_hoi": "Tiếp thị sử dụng Internet và các công nghệ trực tuyến được gọi là ...",
+    "options": [
+      "A. Marketing truyền thống",
+      "B. Marketing quan hệ",
+      "C. Online Marketing",
+      "D. Marketing nguyên nhân"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 103,
+    "cau_hoi": "Chỉ ra yếu tố không phải hạn chế của quảng cáo trực tuyến ?",
+    "options": [
+      "A. Chưa có tiêu chuẩn chung để đánh giá",
+      "B. Khó phân đoạn thị trường",
+      "C. Khó đo lường quy mô thị trường",
+      "D. Khó so sánh các cơ hội quảng cáo"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 104,
+    "cau_hoi": "Loại hình quảng cáo trong đó quảng cáo là các hình ảnh được hiển thị dưới dạng một ô quảng cáo bên trong là một ảnh động thì gọi là",
+    "options": [
+      "A. Quảng cáo banner",
+      "B. Quảng cáo pop-up",
+      "C. Quảng cáo đan xen",
+      "D. Quảng cáo mở rộng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 105,
+    "cau_hoi": "Loại hình quảng cáo trong đó quảng cáo được hiển thị trong một cửa sổ mở ra khi người dùng mở một trang web thì gọi là",
+    "options": [
+      "A. Quảng cáo banner",
+      "B. Quảng cáo pop-up",
+      "C. Quảng cáo đan xen",
+      "D. Quảng cáo mở rộng"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 106,
+    "cau_hoi": "CRM là viết tắt của từ nào?",
+    "options": [
+      "A. Customer Relationship Management",
+      "B. Consumer Relationship Management",
+      "C. Customer Relation Management",
+      "D. Content Relation Management"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 107,
+    "cau_hoi": "Đâu không phải là lợi ích của Marketing trực tuyến đối với người tiêu dùng?",
+    "options": [
+      "A. Lựa chọn hàng hoá phong phú hơn",
+      "B. Tiết kiệm chi phí mua sắm",
+      "C. Có nhiều ưu đãi về giá",
+      "D. Được chăm sóc tốt hơn"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 108,
+    "cau_hoi": "Marketing 4P bao gồm các chiến lược về",
+    "options": [
+      "A. Sản xuất, giá, con người, quy trình",
+      "B. Sản phẩm, giá, kênh phân phối, xúc tiến bán hàng",
+      "C. Sản phẩm, quảng bá, giá cả, con người",
+      "D. Sản phẩm, giá, quy trình, kênh phân phối"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 109,
+    "cau_hoi": "Chỉ số nào là chi phí phải trả cho mỗi 1000 lượt hiển thị quảng cáo trên Facebook?",
+    "options": [
+      "A. CPM (Cost per Mile)",
+      "B. CPA (Cost per Action)",
+      "C. CPT (Cost per Thousand)",
+      "D. CPC (Cost per Click)"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 110,
+    "cau_hoi": "Chỉ số nào để đếm số lượt xem bài quảng cáo Facebook được hiển thị bao nhiêu lần trên News Feed?",
+    "options": [
+      "A. CTR (Click through rate)",
+      "B. Impression",
+      "C. CR (Conversion rate)",
+      "D. CPA (Cost per Action)"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 111,
+    "cau_hoi": "Hình thức quảng cáo nào không thuộc hình thức quảng cáo Facebook?",
+    "options": [
+      "A. Quảng cáo lưu lượng truy cập",
+      "B. Quảng cáo tin nhắn",
+      "C. Quảng cáo Adwords",
+      "D. Quảng cáo chuyển đổi"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 112,
+    "cau_hoi": "Công cụ (phần mềm) nào không dùng để phân tích và đánh giá website?",
+    "options": [
+      "A. Google Analytics",
+      "B. Kissmetrics",
+      "C. Ahrefs",
+      "D. Wordpress"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 113,
+    "cau_hoi": "Tiêu chí nào không thuộc tiêu chí đánh giá website chuẩn SEO?",
+    "options": [
+      "A. Tốc độ tải trang nhanh",
+      "B. Tối ưu kích thước hình ảnh, nội dung mới lạ",
+      "C. Giao diện tương thích mọi thiết bị",
+      "D. Tên miền dễ nhớ"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 114,
+    "cau_hoi": "Tiêu chí nào không thuộc tiêu chí đánh giá website chuyên nghiệp trong Thương mại điện tử?",
+    "options": [
+      "A. Nội dung liên tục được cập nhật",
+      "B. Giá thành hợp lý",
+      "C. Có sự tương tác cao",
+      "D. Thiết kế chuẩn SEO"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 115,
+    "cau_hoi": "Mục đích quảng cáo SEO là gì?",
+    "options": [
+      "A. Tăng thứ hạng website, dễ tìm thấy khi search từ khoá tìm kiếm",
+      "B. Khách hàng thường xuyên nhận được Email quảng cáo",
+      "C. Nội dung quảng cáo thường xuyên xuất hiện trên Youtube",
+      "D. Nội dung quảng cáo dễ dàng tiếp cận với các tài khoản Facebook"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 116,
+    "cau_hoi": "Hình thức quảng cáo nào không thuộc quảng cáo trực tuyến?",
+    "options": [
+      "A. Quảng cáo Banner",
+      "B. Quảng cáo Pop - Up",
+      "C. Quảng cáo Phát tờ rơi",
+      "D. Quảng cáo NewsFeed"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 117,
+    "cau_hoi": "Yếu tố nào không là lợi ích của CRM hướng tới?",
+    "options": [
+      "A. Chăm sóc và quản lý khách hàng chuyên nghiệp",
+      "B. Tăng cường lòng trung thành của khách hàng",
+      "C. Tìm ra cơ hội kinh doanh cùng khách hàng",
+      "D. Tăng nguồn thu từ phí dịch vụ chăm sóc khách hàng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 118,
+    "cau_hoi": "Hoạt động nào không thuộc Facebook Marketing?",
+    "options": [
+      "A. Làm Event",
+      "B. Thiết kế Fanpage và đăng sản phẩm",
+      "C. Gửi Email",
+      "D. Chạy quảng cáo Facebook Ads"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 119,
+    "cau_hoi": "Yếu tố nào là lợi ích của Marketing trực tuyến đối với người bán?",
+    "options": [
+      "A. Dễ dàng tiếp cận được đúng đối tượng mục tiêu",
+      "B. Giảm thiểu được chi phí tiếp thị",
+      "C. Thu thập thông đón thị trường và đối tác nhanh chóng, hiệu quả",
+      "D. Tất cả các phương án còn đều đúng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 120,
+    "cau_hoi": "Bộ phận nào không liên quan trực tiếp tới CRM?",
+    "options": [
+      "A. Bán hàng",
+      "B. Tiếp thị",
+      "C. Kế toán",
+      "D. Chăm sóc khách hàng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 121,
+    "cau_hoi": "Cá nhân hóa tiếp thị trong hoạt động Thương mại điện tử, được đưa ra phương án nào dưới đây?",
+    "options": [
+      "A. Các Website thương mại phân biệt được khách hàng bằng những thói quen mua hàng của khách, không phải phân biệt bằng tên.",
+      "B. Website thương mại cung cấp cho khách hàng tính tương tác và tính cá nhân hoá bằng kỹ thuật kích chuột để tạo ra những danh mục động.",
+      "C. Các Website thương mại cung cấp thông tin, về cơ bản mỗi khách hàng có thể xem và tìm ra sự khác nhau giữa các Website.",
+      "D. Các Website thương mại thu hút khách hàng, cung cấp tính tương tác, về cơ bản, mỗi khách hàng sẽ xem và tìm ra sự khác nhau giữa các Website."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 122,
+    "cau_hoi": "Phương án nào đưa ra lợi ích to lớn cho các doanh nghiệp khi tham gia E_Marketing ?",
+    "options": [
+      "A. Marketing toàn cầu; mua bán hàng hóa/dịch vụ toàn cầu.",
+      "B. Chi phí truyền thông thấp; số lượng đối tượng tiếp nhận lớn; thông điệp đa phương tiện; khả năng tương tác cao.",
+      "C. Chi phí truyền thông lớn; số lượng ít các đối tượng tiếp nhận; khả năng tương tác cao, có thể phản hồi hay giao tiếp trực tiếp.",
+      "D. Doanh nghiệp và đối tượng được tiếp thị có thể phản hồi hay trao đổi trực tiếp trực tiếp."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 123,
+    "cau_hoi": "Công ty ABC gửi những e-mail đến các khách hàng trung thành của mình. Công ty hy vọng rằng những khách hàng này sẽ chuyển tiếp những thông điệp đến bạn bè, đồng nghiệp của họ. Hình thức marketing này được gọi là gì?",
+    "options": [
+      "A. Push marketing",
+      "B. Pull marketing",
+      "C. Test marketing",
+      "D. Viral marketing"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 124,
+    "cau_hoi": "Đâu không phải là yếu tố làm giảm chi phí cho marketing online",
+    "options": [
+      "A. Độ uy tín của thương hiệu, độ hot và chất lượng của sản phẩm.",
+      "B. Kỹ thuật chạy quảng cáo, nội dung chạy quảng cáo",
+      "C. Nhân viên tư vấn, chính sách hậu mãi",
+      "D. Doanh nghiệp có nhiều sản phẩm, hàng hoá"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 125,
+    "cau_hoi": "Đâu không phải là chi phí tạo lập nền cho marketing online",
+    "options": [
+      "A. Chi phí Website.",
+      "B. Chi phí xây dựng Fanpage, Youtube",
+      "C. Chi phí xây dựng nội dung, hình ảnh, video",
+      "D. Chi phí cho trả cho Goolge và Facebook, Tiktok, Zalo"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 126,
+    "cau_hoi": "Tập tin Cookies là",
+    "options": [
+      "A. Một file tạm được tự động tạo ra trong máy tính cá nhân, mỗi khi người dùng truy cập một trang web nào đó, nó sẽ lưu những thông tin liên quan đến cá nhân như tài khoản đăng nhập để sử dụng cho lần sau.",
+      "B. Sử dụng các mạng xã hội và cộng đồng trực tuyến như Facebook, Twitter, Pinterest và Instagram để thu thập thông tin dữ liệu người dùng",
+      "C. Những thông tin về người dùng web như: hành vi, thói quen, những website họ ghé thăm, thông tin họ tìm kiếm,... được ghi lại bởi phần mềm trên máy chủ web",
+      "D. Thông tin người dùng web được thu thập thông qua các cuộc khảo sát online về chất lượng của sản phẩm, dịch vụ"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 127,
+    "cau_hoi": "Nhật ký giao dịch web là",
+    "options": [
+      "A. Một file tạm được tự động tạo ra trong máy tính cá nhân, mỗi khi người dùng truy cập một trang web nào đó, nó sẽ lưu những thông tin liên quan đến cá nhân như tài khoản đăng nhập để sử dụng cho lần sau.",
+      "B. Sử dụng các mạng xã hội và cộng đồng trực tuyến như Facebook, Twitter, Pinterest và Instagram để thu thập thông tin dữ liệu người dùng",
+      "C. Những thông tin về người dùng web như: hành vi, thói quen, những website họ ghé thăm, thông tin họ tìm kiếm,... được ghi lại bởi phần mềm trên máy chủ web",
+      "D. Thông tin người dùng web được thu thập thông qua các cuộc khảo sát online về chất lượng của sản phẩm, dịch vụ"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 128,
+    "cau_hoi": "Quảng cáo và marketing dựa trên mạng xã hội là",
+    "options": [
+      "A. Hiển thị banner quảng cáo, đa phương tiện, video, trò chơi, email, tin nhắn văn bản, tin nhắn trong cửa hàng, mã QR và phiếu giảm giá bên trong các ứng dụng và trò chơi điện tử..",
+      "B. Sử dụng các mạng xã hội và cộng đồng trực tuyến như Facebook, Twitter, Pinterest và Instagram để xây dựng thương hiệu và thúc đẩy doanh thu bán hàng",
+      "C. Một quy trình nâng cao thứ hạng của website trên các công cụ tìm kiếm giúp người dùng có thể tìm thấy trang web dễ dàng hơn trên bảng kết quả tìm kiếm",
+      "D. Một hình thức Marketing dựa trên hiệu suất. Doanh nghiệp trả hoa hồng cho người làm quảng cáo thông qua lượng truy cập, doanh số bán hàng hoặc mức độ thành công của đơn hàng khi người làm quảng cáo đăng tin, quảng bá liên kết về 1 sản phẩm đó."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 129,
+    "cau_hoi": "Năm điểm chính nào sau đây tạo thành 1 vòng tròn khép kín trong quy trình hoạt động của CRM",
+    "options": [
+      "A. Product, Price, Service (Customer Management), Analysis (Business Analitic), Collaborative (Support)",
+      "B. Sales, Marketing, Service (Customer Management), Analysis (Business Analitic), Collaborative (Support)",
+      "C. Sales, Marketing, Service (Customer Management), Place, Product",
+      "D. Sales, Marketing, Place, Analysis (Business Analitic), Collaborative (Support), Price."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 130,
+    "cau_hoi": "Đâu KHÔNG phải lợi ích của một CRM",
+    "options": [
+      "A. Cung cấp cho khách hàng các dịch vụ tốt hơn, nâng cao hiệu quả của trung tâm hỗ trợ khách hàng",
+      "B. Trợ giúp nhân viên bán hàng thực hiện đơn hàng một cách nhanh nhất, đơn giản hóa tiến trình tiếp thị và bán hàng",
+      "C. Quản lý tồn kho và hỗ trợ giải quyết các vấn đề vận chuyển",
+      "D. Phát hiện các khách hàng mới, tăng doanh thu từ khách hàng."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 131,
+    "cau_hoi": "Trong marketing online thuật ngữ SEO (Search Engine Optimization), là",
+    "options": [
+      "A. Tối ưu các chức năng tìm kiếm sản phẩm, mặt hàng trên các website thương mại điện tử của doanh nghiệp.",
+      "B. Một quy trình nâng cao thứ hạng của website trên các công cụ tìm kiếm giúp người dùng có thể tìm thấy trang web dễ dàng hơn trên bảng kết quả tìm kiếm.",
+      "C. Một hình thức Marketing dựa trên hiệu suất. Doanh nghiệp trả hoa hồng cho người làm quảng cáo thông qua lượng truy cập, doanh số bán hàng hoặc mức độ thành công của đơn hàng khi người làm quảng cáo đăng tin, quảng bá liên kết về 1 sản phẩm đó.",
+      "D. Tạo ra những video hướng dẫn, đánh giá so sánh các sản phẩm, nhằm cung cấp cho khách hàng những thông tin trực quan rồi đăng lên Youtube, và gắn những link liên kết của sản phẩm ở phần mô tả của video, sau đó sử dụng Call to action (CTA) để kích thích người xem click vào link bên dưới để mua sản phẩm."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 132,
+    "cau_hoi": "Quảng cáo trực tuyến News Feed là",
+    "options": [
+      "A. Là dạng quảng cáo được thể hiện dưới dạng một cửa sổ mới bật lên khi người sử dụng bắt đầu mở một trang web.",
+      "B. Là dạng quảng cáo được thể hiện theo cách các ảnh tĩnh (jpg, png, gif) hoặc ảnh động (tạo bằng Flash) được hiển thị trong các khung của trang web khác",
+      "C. Là một loại quảng cáo đa phương tiện xuất hiện chồng lên nội dung của trang web được yêu cầu và có thể biến mất sau một khoảng thời gian được đặt trước",
+      "D. Là dạng quảng cáo mà nội dung nằm trong cột chính giữa trung tâm của trang chủ Facebook, là một danh sách cập nhật liên tục, những tin tức từ Bạn bè và các Trang bạn đang follow Facebook."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 133,
+    "cau_hoi": "Quảng cáo trực tuyến sử dụng Pop-up là",
+    "options": [
+      "A. Là dạng quảng cáo được thể hiện dưới dạng một cửa sổ mới bật lên khi người sử dụng bắt đầu mở một trang web.",
+      "B. Là dạng quảng cáo được thể hiện theo cách các ảnh tĩnh (jpg, png, gif) hoặc ảnh động (tạo bằng Flash) được hiển thị trong các khung của trang web khác",
+      "C. Là một loại quảng cáo đa phương tiện xuất hiện chồng lên nội dung của trang web được yêu cầu và có thể biến mất sau một khoảng thời gian được đặt trước",
+      "D. Là dạng quảng cáo mà nội dung nằm trong cột chính giữa trung tâm của trang chủ Facebook, là một danh sách cập nhật liên tục, những tin tức từ Bạn bè và các Trang bạn đang follow Facebook."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 134,
+    "cau_hoi": "Quảng cáo trực tuyến sử dụng banner là",
+    "options": [
+      "A. Là dạng quảng cáo được thể hiện dưới dạng một cửa sổ mới bật lên khi người sử dụng bắt đầu mở một trang web.",
+      "B. Là dạng quảng cáo được thể hiện theo cách các ảnh tĩnh (jpg, png, gif) hoặc ảnh động (tạo bằng Flash) được hiển thị trong các khung của trang web khác",
+      "C. Là một loại quảng cáo đa phương tiện xuất hiện chồng lên nội dung của trang web được yêu cầu và có thể biến mất sau một khoảng thời gian được đặt trước",
+      "D. Là dạng quảng cáo mà nội dung nằm trong cột chính giữa trung tâm của trang chủ Facebook, là một danh sách cập nhật liên tục, những tin tức từ Bạn bè và các Trang bạn đang follow Facebook."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 135,
+    "cau_hoi": "Đâu là chiến lược marketing dựa trên giá",
+    "options": [
+      "A. Doanh nghiệp tập trung vào việc xây dựng sản phẩm và thương hiệu: xem xét cả tính năng của sản phẩm lẫn nhu cầu cơ bản của khách hàng tiềm năng, xây dựng chuỗi sản phẩm theo chủ đề, sắp xếp trưng bày các sản phẩm theo nhóm hay quy trình sản xuất",
+      "B. Doanh nghiệp coi khách hàng là trung gian, phân chia khách hàng thành từng nhóm có cùng đặc điểm, ưu tiên việc giao tiếp và đáp ứng nhu cầu của khách hàng.",
+      "C. Doanh nghiệp coi việc giảm giá thành sản phẩm là trung tâm, tính toán tổng của tất cả các chi phí tài chính mà khách hàng trả tiền (bao gồm cả chi phí giao dịch) để có được sản phẩm là ít nhất",
+      "D. Doanh nghiệp coi việc xây dựng các địa điểm lưu trữ, phân phối sản phẩm là là trung tâm, các sản phẩm hoặc dịch vụ có sẵn tại nhiều địa điểm khác nhau, đồng thời sản phẩm phải có mặt đúng địa điểm và ở thời điểm tốt nhất để bán chúng."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 136,
+    "cau_hoi": "Đâu là chiến lược marketing dựa trên khách hàng",
+    "options": [
+      "A. Doanh nghiệp tập trung vào việc xây dựng sản phẩm và thương hiệu: xem xét cả tính năng của sản phẩm lẫn nhu cầu cơ bản của khách hàng tiềm năng, xây dựng chuỗi sản phẩm theo chủ đề, sắp xếp trưng bày các sản phẩm theo nhóm hay quy trình sản xuất",
+      "B. Doanh nghiệp coi khách hàng là trung gian, phân chia khách hàng thành từng nhóm có cùng đặc điểm, ưu tiên việc giao tiếp và đáp ứng nhu cầu của khách hàng.",
+      "C. Doanh nghiệp coi việc giảm giá thành sản phẩm là trung tâm, tính toán tổng của tất cả các chi phí tài chính mà khách hàng trả tiền (bao gồm cả chi phí giao dịch) để có được sản phẩm là ít nhất",
+      "D. Doanh nghiệp coi việc xây dựng các địa điểm lưu trữ, phân phối sản phẩm là là trung tâm, các sản phẩm hoặc dịch vụ có sẵn tại nhiều địa điểm khác nhau, đồng thời sản phẩm phải có mặt đúng địa điểm và ở thời điểm tốt nhất để bán chúng."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 137,
+    "cau_hoi": "Đâu là chiến lược marketing dựa trên sản phẩm",
+    "options": [
+      "A. Doanh nghiệp tập trung vào việc xây dựng sản phẩm và thương hiệu: xem xét cả tính năng của sản phẩm lẫn nhu cầu cơ bản của khách hàng tiềm năng, xây dựng chuỗi sản phẩm theo chủ đề, sắp xếp trưng bày các sản phẩm theo nhóm hay quy trình sản xuất",
+      "B. Doanh nghiệp coi khách hàng là trung gian, phân chia khách hàng thành từng nhóm có cùng đặc điểm, ưu tiên việc giao tiếp và đáp ứng nhu cầu của khách hàng.",
+      "C. Doanh nghiệp coi việc giảm giá thành sản phẩm là trung tâm, tính toán tổng của tất cả các chi phí tài chính mà khách hàng trả tiền (bao gồm cả chi phí giao dịch) để có được sản phẩm là ít nhất",
+      "D. Doanh nghiệp coi việc xây dựng các địa điểm lưu trữ, phân phối sản phẩm là là trung tâm, các sản phẩm hoặc dịch vụ có sẵn tại nhiều địa điểm khác nhau, đồng thời sản phẩm phải có mặt đúng địa điểm và ở thời điểm tốt nhất để bán chúng."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 138,
+    "cau_hoi": "Phối thức 4P trong Marketing Online là",
+    "options": [
+      "A. Product, Price, Promotion, Presentation",
+      "B. Product, Price, Promotion, Place",
+      "C. Product, Price, Promotion, Progress",
+      "D. Product, Price, Promotion, Procedure."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 139,
+    "cau_hoi": "Đâu không phải là lợi ích của Marketing Online với doanh nghiệp",
+    "options": [
+      "A. Doanh nghiệp có được các thông tin về thị trường và đối tác một cách hiệu quả, từ đó xây dựng được chiến lược marketing tối ưu, khai thác mọi cơ hội của thị trường trong nước, khu vực và quốc tế.",
+      "B. Giúp doanh nghiệp xây dựng một chiến lược marketing toàn cầu với chi phí thấp vì giảm thiểu được các chi phí quảng cáo, tổ chức hội chợ xúc tiến thương mại, trưng bày giới thiệu sản phẩm",
+      "C. Tăng niềm tin cho khách hàng về sản phẩm, hàng hoá khi khách hàng được cầm nắm, dùng thử",
+      "D. Giúp doanh nghiệp cá biệt hóa sản phẩm đến từng khách hàng. Doanh nghiệp có thể đáp ứng yêu cầu của số đông người tiêu dùng, đồng thời vẫn có thể “cá nhân hóa” từng khách hàng."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 140,
+    "cau_hoi": "Tiếp thị trực tuyến Pay-per-click\" hay “PPC” là",
+    "options": [
+      "A. Là một cách doanh nghiệp tiếp thị trên các công cụ tìm kiếm. Đây là một quá trình doanh nghiệp thu hút các lượt truy cập miễn phí và có xếp hạng vị trí cao trên các trang kết quả của công cụ tìm kiếm bằng cách trả tiền cho các quảng cáo của doanh nghiệp.",
+      "B. Là hình thức thực hiện các hoạt động marketing trên mạng internet thông qua việc sử dụng các kênh mạng xã hội (social media) nhằm mục đích xây dựng thương hiệu và quảng bá sản phẩm hoặc dịch vụ",
+      "C. Là quá trình sử dụng email để gửi thông điệp tiếp thị trực tiếp tới mọi người nhằm nỗ lực giành được khách hàng mới và giữ chân những khách hàng hiện tại",
+      "D. Là hình thức tiếp thị mà các nhà quảng cáo trả tiền để hiển thị quảng cáo của họ trên các công cụ tìm kiếm và các nền tảng trực tuyến khác, chẳng hạn như Facebook, YouTube, LinkedIn và Instagram."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 141,
+    "cau_hoi": "Tiếp thị trực tuyến qua email (Email Marketing) là",
+    "options": [
+      "A. Là một cách doanh nghiệp tiếp thị trên các công cụ tìm kiếm. Đây là một quá trình doanh nghiệp thu hút các lượt truy cập miễn phí và có xếp hạng vị trí cao trên các trang kết quả của công cụ tìm kiếm bằng cách trả tiền cho các quảng cáo của doanh nghiệp.",
+      "B. Là hình thức thực hiện các hoạt động marketing trên mạng internet thông qua việc sử dụng các kênh mạng xã hội (social media) nhằm mục đích xây dựng thương hiệu và quảng bá sản phẩm hoặc dịch vụ",
+      "C. Là quá trình sử dụng email để gửi thông điệp tiếp thị trực tiếp tới mọi người nhằm nỗ lực giành được khách hàng mới và giữ chân những khách hàng hiện tại",
+      "D. Là hình thức tiếp thị mà các nhà quảng cáo trả tiền để hiển thị quảng cáo của họ trên các công cụ tìm kiếm và các nền tảng trực tuyến khác, chẳng hạn như Facebook, YouTube, LinkedIn và Instagram."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 142,
+    "cau_hoi": "Tiếp thị trực tuyến qua mạng xã hội (Social Media Marketing) là",
+    "options": [
+      "A. Là một cách doanh nghiệp tiếp thị trên các công cụ tìm kiếm. Đây là một quá trình doanh nghiệp thu hút các lượt truy cập miễn phí và có xếp hạng vị trí cao trên các trang kết quả của công cụ tìm kiếm bằng cách trả tiền cho các quảng cáo của doanh nghiệp.",
+      "B. Là hình thức thực hiện các hoạt động marketing trên mạng internet thông qua việc sử dụng các kênh mạng xã hội (social media) nhằm mục đích xây dựng thương hiệu và quảng bá sản phẩm hoặc dịch vụ",
+      "C. Là quá trình sử dụng email để gửi thông điệp tiếp thị trực tiếp tới mọi người nhằm nỗ lực giành được khách hàng mới và giữ chân những khách hàng hiện tại",
+      "D. Là hình thức tiếp thị mà các nhà quảng cáo trả tiền để hiển thị quảng cáo của họ trên các công cụ tìm kiếm và các nền tảng trực tuyến khác, chẳng hạn như Facebook, YouTube, LinkedIn và Instagram."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 143,
+    "cau_hoi": "Tiếp thị trực tuyến qua công cụ tìm kiếm (SEM) là",
+    "options": [
+      "A. Là một cách doanh nghiệp tiếp thị trên các công cụ tìm kiếm. Đây là một quá trình doanh nghiệp thu hút các lượt truy cập miễn phí và có xếp hạng vị trí cao trên các trang kết quả của công cụ tìm kiếm bằng cách trả tiền cho các quảng cáo của doanh nghiệp.",
+      "B. Là hình thức thực hiện các hoạt động marketing trên mạng internet thông qua việc sử dụng các kênh mạng xã hội (social media) nhằm mục đích xây dựng thương hiệu và quảng bá sản phẩm hoặc dịch vụ",
+      "C. Là quá trình sử dụng email để gửi thông điệp tiếp thị trực tiếp tới mọi người nhằm nỗ lực giành được khách hàng mới và giữ chân những khách hàng hiện tại",
+      "D. Là hình thức tiếp thị mà các nhà quảng cáo trả tiền để hiển thị quảng cáo của họ trên các công cụ tìm kiếm và các nền tảng trực tuyến khác, chẳng hạn như Facebook, YouTube, LinkedIn và Instagram."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 144,
+    "cau_hoi": "Loại thẻ nào có độ bảo mật cao hơn các loại thẻ còn lại",
+    "options": [
+      "A. Thẻ mua hàng",
+      "B. Thẻ rút tiền mặt ATM",
+      "C. Thẻ thông minh",
+      "D. Thẻ từ"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 145,
+    "cau_hoi": "Một người thực hiện thanh toán các hóa đơn tiền điện, điện thoại, internet bằng cách vào các website của những nhà cung cấp dịch vụ trên và nhập vào đó thông tin tài khoản để thanh toán, đây là hình thức thanh toán điện tử gì?",
+    "options": [
+      "A. Thanh toán hoá đơn trực tuyến",
+      "B. Cổng thanh toán hoá đơn trực tuyến",
+      "C. Ngân hàng điện tử",
+      "D. Thẻ tín dụng ảo"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 146,
+    "cau_hoi": "Yếu tố nào không phải lợi ích của dịch vụ ngân hàng điện tử",
+    "options": [
+      "A. Thanh toán các hoá đơn trực tuyến",
+      "B. Truy cập các thông tin về tài khoản và các giao dịch đã thực hiện",
+      "C. Truy cập mọi nơi mọi lúc",
+      "D. Tương tác trực tiếp với nhân viên ngân hàng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 147,
+    "cau_hoi": "Hạn chế khó khắc phục nhất khi đẩy mạnh cung cấp dịch vụ Internet banking tại VN là",
+    "options": [
+      "A. Khó đảm bảo các vấn đề an toàn, bảo mật",
+      "B. Thiếu vốn đầu tư và công nghệ",
+      "C. Hạn chế về trình độ trong ngành ngân hàng",
+      "D. Thị trường tiềm năng nhỏ"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 148,
+    "cau_hoi": "Đâu không phải là lợi ích với doanh nghiệp khi sử dụng hoá đơn điện tử?",
+    "options": [
+      "A. Giúp doanh nghiệp hiện diện trên toàn thế giới",
+      "B. Cải thiện chất lượng dịch vụ khách hàng",
+      "C. Thu hút thêm nhiều khách hàng tiềm năng",
+      "D. Giảm chi phí xử lý giao dịch"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 149,
+    "cau_hoi": "Một loại thẻ thanh toán cho phép chủ thẻ rút tiền trực tiếp từ tài khoản tiền gửi của mình tại ngân hàng. Đây là loại thẻ nào?",
+    "options": [
+      "A. Thẻ ghi nợ, thẻ tín dụng",
+      "B. Thẻ thanh toán điện tử",
+      "C. Thẻ mua hàng",
+      "D. Thẻ khách VIP"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 150,
+    "cau_hoi": "Trên góc độ khách hàng sử dụng hoá đơn điện tử, hãy chỉ ra vấn đề KHÔNG phải là lợi ích đối với họ",
+    "options": [
+      "A. Không bị giới hạn về thời gian và địa điểm thanh toán hoá đơn.",
+      "B. Dễ dàng lưu trữ các loại hoá đơn",
+      "C. Giảm chi phí",
+      "D. Nhận ít hơn những mẩu quảng cáo từ các doanh nghiệp gửi hoá đơn"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 151,
+    "cau_hoi": "Lợi ích cơ bản nhất của Internet banking là gì?",
+    "options": [
+      "A. Xây dựng lòng trung thành và gia tăng lợi nhuận cho khách hàng",
+      "B. Tăng mức độ thuận tiện trong giao dịch của khách hàng",
+      "C. Tạo điều kiện cung ứng thêm các dịch vụ cho khách hàng",
+      "D. Tiết kiệm chi phí giao dịch"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 152,
+    "cau_hoi": "Một người sử dụng thẻ để mua một số sách trên mạng. Các khoản thanh toán bị trừ trực tiếp từ tài khoản tiền gửi của ông đặt tại ngân hàng Vietcombank. Trong trường hợp này, ông sử dụng loại thẻ nào?",
+    "options": [
+      "A. Thẻ tín dụng - credit car",
+      "B. Thẻ ghi nợ - debit card.",
+      "C. Thẻ mua hàng - charge car",
+      "D. Ví điện tử - e-wallet."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 153,
+    "cau_hoi": "Dịch vụ kết nối người bán hàng, khách hàng, và các ngân hàng liên quan để thực hiện các giao dịch thanh toán điện tử được gọi là gì?",
+    "options": [
+      "A. Người bán - merchant.",
+      "B. Ngân hàng phát hành - issuing bank.",
+      "C. Ngân hàng thông báo - acquiring bank.",
+      "D. Dịch vụ thanh toán trực tuyến - payment processing service."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 154,
+    "cau_hoi": "Một loại thẻ thanh toán không có giới hạn nhất định, chủ thẻ phải trả các khoản chi tiêu, mua sắm hàng tháng. Đây là loại thẻ nào",
+    "options": [
+      "A. Thẻ tín dụng",
+      "B. Thẻ mua hàng",
+      "C. Thẻ thanh toán điện tử",
+      "D. Thẻ ghi nợ"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 155,
+    "cau_hoi": "Sử dụng ........ khách hàng không cần phải điền các thông tin vào các đơn đặt hàng trực tuyến mà chỉ cần chạy phần mềm trên máy tính.",
+    "options": [
+      "A. Tiền số hoá",
+      "B. Tiền điện tử",
+      "C. Ví điện tử",
+      "D. Séc điện tử"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 156,
+    "cau_hoi": "Hãng nào sau đây không phải là Ví điện tử?",
+    "options": [
+      "A. Momo Pay",
+      "B. VTC Cab",
+      "C. Zalo Pay",
+      "D. Moca Pay"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 157,
+    "cau_hoi": "Thẻ nào là loại thẻ thanh toán?",
+    "options": [
+      "A. Thẻ nhân viên",
+      "B. Thẻ khách hàng",
+      "C. Thẻ điện thoại",
+      "D. Thẻ trả trước"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 158,
+    "cau_hoi": "Đặc điểm nào là sự khác biệt rõ ràng giữa Thẻ tín dụng và thẻ ghi nợ?",
+    "options": [
+      "A. Sử dụng trong thanh toán điện tử",
+      "B. Được ngân hàng cấp",
+      "C. Cần số dư tài khoản để thanh toán",
+      "D. Có thời hạn sử dụng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 159,
+    "cau_hoi": "Thanh toán điện tử có thể gặp rủi ro gì?",
+    "options": [
+      "A. Tiền giả",
+      "B. Tiền chuyển chậm",
+      "C. Thẻ tín dụng bất hợp pháp",
+      "D. Tất cả các đáp án còn lại đều đúng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 160,
+    "cau_hoi": "Yếu tố nào không phải là lợi ích của thanh toán điện tử?",
+    "options": [
+      "A. Nhanh chóng, thuận tiện",
+      "B. Không mất phí",
+      "C. Không sử dụng tiền mặt",
+      "D. Dễ dàng theo dõi và kiểm soát tài khoản"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 161,
+    "cau_hoi": "Loại thẻ nào không phải là thẻ thanh toán điện tử phổ biến?",
+    "options": [
+      "A. Thẻ mua hàng",
+      "B. Thẻ tín dụng",
+      "C. Thẻ trả trước",
+      "D. Thẻ điện thoại"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 162,
+    "cau_hoi": "Phương thức thanh toán nào không là thanh toán điện tử?",
+    "options": [
+      "A. QR Pay",
+      "B. Ví điện tử",
+      "C. COD",
+      "D. Quẹt thẻ tại quầy"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 163,
+    "cau_hoi": "Phương tiện thanh toán nào chưa phổ biến trong thương mại điện tử tại Việt Nam?",
+    "options": [
+      "A. Thẻ tín dụng",
+      "B. Ví điện tử",
+      "C. Tiền điện tử Bitcoin",
+      "D. Tiền mặt"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 164,
+    "cau_hoi": "Phương tiện thanh toán có nhiều tiện ích, tiết kiệm tiền mặt, an toàn, đơn giản, linh hoạt là",
+    "options": [
+      "A. Hối phiếu",
+      "B. Lệnh phiếu",
+      "C. Séc",
+      "D. Thẻ"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 165,
+    "cau_hoi": "Chỉ ra yếu tố không phải là lợi ích của Online Banking?",
+    "options": [
+      "A. Thanh toán hoá đơn qua mạng",
+      "B. Truy cập mọi lúc",
+      "C. Giao tiếp trực tiếp với nhân viên",
+      "D. Xem chi tiết các giao dịch đã thực"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 166,
+    "cau_hoi": "Dịch vụ nào không thuộc khả năng của Home Banking?",
+    "options": [
+      "A. In séc mới từ Internet",
+      "B. Thanh toán hoá đơn",
+      "C. Xem thông tin về tài khoản",
+      "D. Chuyển tiền giữa các tài khoản"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 167,
+    "cau_hoi": "Hai giao thức chủ yếu đảm bảo an toàn trong thanh toán điện tử là",
+    "options": [
+      "A. HTTPS và SMTP",
+      "B. SSL và SET",
+      "C. SMTP và POP3",
+      "D. HTTPS và POP3"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 168,
+    "cau_hoi": "Giao dịch điện tử được thực hiện tự động từng phần hoặc toàn bộ thông qua hệ thống thông tin được thiết lập sẵn được gọi là",
+    "options": [
+      "A. Giao dịch điện tử tự động",
+      "B. Giao dịch điện tử",
+      "C. Giao dịch điện tử tự động giữa người mua và người bán",
+      "D. Giao dịch thương mại điện tử"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 169,
+    "cau_hoi": "Khi một ví điện tử liên kết với một tài khoản ngân hàng và tài khoản ngân hàng bị tạm thời phong toá thì",
+    "options": [
+      "A. Không thể sử dụng ví điện tử để thanh toán",
+      "B. Ví điện tử vẫn sử dụng để thanh toán bình thường",
+      "C. Có thể sử dụng ví điện tử để khôi phục tài khoản ngân hàng",
+      "D. Sử dụng ví điện tử thay thế cho ngân hàng điện tử để thực hiện các giao dịch ngân hàng điện tử khác"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 170,
+    "cau_hoi": "Hạn chế khó khắc phục nhất khi đẩy mạnh cung cấp dịch vụ Internet banking tại Việt Nam là",
+    "options": [
+      "A. Khó đảm bảo các vấn đề an toàn, bảo mật",
+      "B. Thiếu vốn đầu tư và công nghệ",
+      "C. Hạn chế về trình độ trong ngành ngân hàng",
+      "D. Thị trường tiềm năng nhỏ"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 171,
+    "cau_hoi": "Lợi ích cơ bản nhất của Internet banking là gì?",
+    "options": [
+      "A. Tiết kiệm chi phí giao dịch",
+      "B. Tạo điều kiện cung cấp thêm các dịch vụ cho khách hàng",
+      "C. Tăng mức độ thuận tiện trong giao dịch của khách hàng",
+      "D. Xây dựng lòng trung thành và gia tăng lợi nhuận cho khách hàng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 172,
+    "cau_hoi": "Trong giao dịch thương mại quốc tế, với những hợp đồng có giá trị lớn các doanh nghiệp thường phải sử dụng hình thức thanh toán nào?",
+    "options": [
+      "A. Thanh toán bằng thẻ",
+      "B. Thanh toán bằng chữ ký số",
+      "C. Thanh toán bằng thư điện tử",
+      "D. Thanh toán qua thư tín dụng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 173,
+    "cau_hoi": "Mr.John đăng ký sử dụng một dịch vụ thanh toán cho phép tập hợp tất cả các hoá đơn Mr.John phải trả trong tháng từ các nhà cung cấp dịch vụ khác nhau, và chỉ phải thực hiện một thanh toán duy nhất. Đây là ví dụ về hình thức thanh toán điện tử nào",
+    "options": [
+      "A. Cổng thanh toán hoá đơn trực tuyến.",
+      "B. Thẻ tín dụng ảo",
+      "C. Thanh toán hoá đơn trực tuyến",
+      "D. Ngân hàng điện tử"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 174,
+    "cau_hoi": "Quá trình kiểm tra để xác định xem thông tin về thẻ có chính xác không và số dư tiền trên thẻ đủ để thanh toán cho giao dịch hay không được gọi là gì?",
+    "options": [
+      "A. Xác thực.",
+      "B. Mua hàng.",
+      "C. Thanh toán",
+      "D. Phê duyệt."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 175,
+    "cau_hoi": "Quá trình chuyển tiền từ tài khoản của người mua sang tài khoản của người bán được gọi là gì?",
+    "options": [
+      "A. Thanh toán - settlement.",
+      "B. Phê duyệt - approval.",
+      "C. Mua hàng - procurement.",
+      "D. Xác thực - authorization."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 176,
+    "cau_hoi": "Câu nào sau đây nói về hoá đơn điện tử là sai",
+    "options": [
+      "A. Hóa đơn điện tử là tập hợp thông điệp dữ liệu về bán hàng hoá, cung ứng dịch vụ được tạo, lập, gửi, nhận, lưu trữ quản lý bằng phương tiện điện tử",
+      "B. Hóa đơn điện tử được khởi tạo, lập, xử lý trên hệ thống máy tính của tổ chức đã được cấp mã số thuế khi bán hàng hóa, dịch vụ và được lưu trữ trên máy tính của các bên theo quy định của pháp luật về giao dịch điện tử.",
+      "C. Hóa đơn điện tử đảm bảo nguyên tắc: xác định được số hóa đơn theo nguyên tắc liên tục và trình tự thời gian, mỗi số hóa đơn đảm bảo chỉ được lập và sử dụng một lần duy nhất.",
+      "D. Hóa đơn điện tử do doanh nghiệp tự tạo lập, tự quản lý bằng phần mềm của doanh nghiệp có sử dụng chữ ký số mà không cần sự cho phép của cơ quan quản lý thuế"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 177,
+    "cau_hoi": "Ví điện tử là",
+    "options": [
+      "A. Là một tài khoản ngân hàng của người dùng để thanh toán các giao dịch trực tuyến phổ biến hiện nay",
+      "B. Là một tài khoản online do nhà cung cấp ví điện tử tạo ra để lưu trữ tất cả thông tin cá nhân của người dùng và thanh toán các giao dịch trực tuyến phổ biến hiện nay",
+      "C. Là một tài khoản mạng ngang hàng của người dùng để thanh toán các giao dịch trực tuyến phổ biến hiện nay",
+      "D. Là một tài khoản online do người dùng tự tạo ra để lưu trữ tất cả thông tin cá nhân của người dùng và thanh toán các giao dịch trực tuyến phổ biến hiện nay"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 178,
+    "cau_hoi": "Đâu là khẳng định đúng về PayPal",
+    "options": [
+      "A. PayPal là một dạng thẻ cho phép thanh toán quốc tế",
+      "B. PayPal là một hệ thống xác thực các giao dịch và thanh toán trên internet",
+      "C. PayPal là một ứng dụng thanh toán trực tuyến và chuyển tiền quốc tế thông qua mạng Internet thay thế cho việc thanh toán phương thức tiền truyền thống",
+      "D. PayPal là một website của một ngân hàng cho phép thanh toán trên toàn cầu"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 179,
+    "cau_hoi": "Thẻ ghi nợ là loại thẻ cho phép",
+    "options": [
+      "A. Người dùng tiêu quá mức số tiền trong thẻ với một hạn mức xác định",
+      "B. Người dùng chỉ được chi tiêu trong số tiền có trong thẻ",
+      "C. Người dùng tiêu vượt mức tuỳ ý, không có giới hạn",
+      "D. Người dùng chỉ tiêu phải để lại trong thẻ 1 mức tiền tối thiểu lớn hơn 0"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 180,
+    "cau_hoi": "Thẻ tín dụng là loại thẻ cho phép",
+    "options": [
+      "A. Người dùng tiêu quá mức số tiền trong thẻ với một hạn mức xác định",
+      "B. Người dùng chỉ được chi tiêu trong số tiền có trong thẻ",
+      "C. Người dùng tiêu vượt mức tuỳ ý, không có giới hạn",
+      "D. Người dùng chỉ tiêu phải để lại trong thẻ 1 mức tiền tối thiểu lớn hơn 0"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 181,
+    "cau_hoi": "Đâu không phải là lợi ích của thanh toán điện tử với người tiêu dùng",
+    "options": [
+      "A. Nhanh chóng, tiện lợi. Tiết kiệm chi phí và thời gian",
+      "B. An toàn, bảo mật thông tin",
+      "C. Tiếp cận với thị trường toàn cầu",
+      "D. Phải đăng ký và sử dụng các hình thức thanh toán điện tử"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 182,
+    "cau_hoi": "Đối tượng nào không tham gia vào giao dịch thanh toán điện tử",
+    "options": [
+      "A. Bên nhận thanh toán (thường là bên cung cấp hàng hóa, dịch vụ)",
+      "B. Bên có nghĩa vụ thanh toán (thường là bên mua hàng hóa, dịch vụ)",
+      "C. Bên vận chuyển hàng hoá",
+      "D. Tổ chức tài chính - ngân hàng và tổ chức cung cấp phương tiện, dịch vụ thanh toán"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 183,
+    "cau_hoi": "Đâu không phải là điều kiện cần thiết để có thể phát triển hệ thống thanh toán điện tử gồm",
+    "options": [
+      "A. Cơ sở pháp lý, Hạ tầng nhận thức và ứng dụng của xã hội",
+      "B. Hệ thống thanh toán ngân hàng",
+      "C. Hạ tầng an toàn bảo mật",
+      "D. Tiền mặt"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 184,
+    "cau_hoi": "Lý do chữ ký số không thể giả mạo là phương án nào dưới đây?",
+    "options": [
+      "A. Khi A ký văn bản X bằng chữ ký số thì không thể sửa đổi nội dung của X.",
+      "B. Khi ký vào văn bản bằng chữ ký số, thì văn bản này đã có tính pháp lý.",
+      "C. Chữ ký số của mỗi một văn bản là duy nhất.",
+      "D. Chỉ có duy nhất người gửi mới có khóa bí mật (khóa riêng)."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 185,
+    "cau_hoi": "Trong quy trình sử dụng chữ ký số để ký kết hợp đồng, người gửi đã gửi cho người nhận những thông điệp nào?",
+    "options": [
+      "A. Hợp đồng điện tử",
+      "B. Chữ ký số",
+      "C. Hợp đồng điện tử và chữ ký số",
+      "D. Bản rút gọn của hợp đồng điện tử và chữ ký số"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 186,
+    "cau_hoi": "Trong các hình thức hợp đồng điện tử dưới đây, hình thức nào là an toàn nhất",
+    "options": [
+      "A. Hợp đồng điện tử hình thành qua các giao dịch tự động",
+      "B. Hợp đồng hình thành qua thư điện tử",
+      "C. Hợp đồng ký kết trên sàn giao dịch điện tử",
+      "D. Hợp đồng điện tử có sử dụng chữ ký số"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 187,
+    "cau_hoi": "Hợp đồng điện tử hình thành trong quá trình khách hàng mua hàng tại amazon.com là loại hợp đồng điện tử nào?",
+    "options": [
+      "A. Hợp đồng truyền thống được đưa lên web",
+      "B. Hợp đồng điện tử hình thành qua giao dịch tự động",
+      "C. Hợp đồng điện tử hình thành qua thư điện tử",
+      "D. Hợp đồng điện tử có sử dụng chữ ký số"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 188,
+    "cau_hoi": "Khách hàng thực hiện các khoản thanh toán hàng tháng thông qua một website thanh toán trực tuyến do ngân hàng cung cấp. Đây là ví dụ về",
+    "options": [
+      "A. Thẻ tín dụng ảo - virtual credit card",
+      "B. Cổng thanh toán hóa đơn trực tuyến - bill consolidator",
+      "C. Ngân hàng điện tử - online banking",
+      "D. Thanh toán hóa đơn trực tuyến - biller direct"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 189,
+    "cau_hoi": "Quá trình kiểm tra để xác định xem thông tin về thẻ có chính xác không và số dư tiền trên thẻ đủ để thanh toán cho giao dịch hay không được gọi là gì?",
+    "options": [
+      "A. Mua hàng procurement.",
+      "B. Thanh toán",
+      "C. Phê duyệt - approval.",
+      "D. Xác thực - authorization"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 190,
+    "cau_hoi": "Tổ chức cung cấp tài khoản chấp nhận thanh toán cho người bán hay Internet Merchant Accounts với mục đích chấp nhận các khoản thanh toán bằng thẻ tín dụng được gọi là gì?",
+    "options": [
+      "A. Ngân hàng thông báo - acquiring bank.",
+      "B. Tổ chức cung cấp thẻ tín dụng - credit card association",
+      "C. Ngân hàng phát hành - issuing bank.",
+      "D. Nhà cung cấp dịch vụ - processor."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 191,
+    "cau_hoi": "Giao dịch điện tử được thực hiện tự động từng phần hoặc toàn bộ thông qua hệ thống thông tin được thiết lập sẵn được gọi là",
+    "options": [
+      "A. Giao dịch điện tử tự động",
+      "B. Giao dịch điện tử",
+      "C. Giao dịch điện tử bán tự động",
+      "D. Giao dịch thương mại điện tử"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 192,
+    "cau_hoi": "Thông điệp dữ liệu do tổ chức cung cấp dịch vụ chứng thực chữ ký điện tử phát hành nhằm xác nhận cơ quan, tổ chức, cá nhân được chứng thực là người ký chữ ký điện tử được gọi là",
+    "options": [
+      "A. Chứng thư điện tử",
+      "B. Chứng nhận điện tử",
+      "C. Chứng thư chứng thực chữ ký số",
+      "D. Chứng thực điện tử chứng thực chữ ký số"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 193,
+    "cau_hoi": "Chủ thể nào sau đây không tham gia trực tiếp vào giao dịch thanh toán điện tử?",
+    "options": [
+      "A. Bên có nghĩa vụ thanh toán điện tử",
+      "B. Bên nhận thanh toán điện tử",
+      "C. Tổ chức cung cấp dịch vụ thanh toán điện tử",
+      "D. Tổ chức cung cấp dịch vụ hạ tầng công nghệ"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 194,
+    "cau_hoi": "Điều kiện để thực hiện thanh toán điện tử là gì",
+    "options": [
+      "A. Cơ sở pháp luật",
+      "B. Hệ thống thanh toán điện tử ngân hàng",
+      "C. Hạ tầng công nghệ",
+      "D. Cả ba điều kiện trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 195,
+    "cau_hoi": "Chỉ ra yếu tố không phải đặc điểm của chữ kí điện tử",
+    "options": [
+      "A. Bằng chứng pháp lý: xác minh người lập chứng từ",
+      "B. Ràng buộc trách nhiệm: người kí có trách nhiệm với nội dung trong văn bản",
+      "C. Đồng ý: thể hiện sự tán thành và cam kết thực hiện các nghĩa vụ trong chứng từ",
+      "D. Duy nhất: Chỉ duy nhất người kí có khả năng kí điện tử vào văn bản*"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 196,
+    "cau_hoi": "Tính hợp lệ của một chứng thực số dựa vào điều gì ?",
+    "options": [
+      "A. Tính chính xác của Quyền cấp chứng chỉ (CA)",
+      "B. Tính hợp lệ của người sở hữu .",
+      "C. Tính hợp lệ của khóa công khai",
+      "D. Giai đoạn chứng chỉ được sử dụng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 197,
+    "cau_hoi": "Hợp đồng điện tử là hợp đồng sử dụng hình thức nào sau đây?",
+    "options": [
+      "A. Được soạn thảo trên máy tính và được đưa lên Web",
+      "B. Được hình thành thông qua giao dịch tự động",
+      "C. Được thể hiện bằng âm thanh",
+      "D. Các hình thức trên đều đúng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 198,
+    "cau_hoi": "Các bên trong giao dịch điện tử bắt buộc là",
+    "options": [
+      "A. Thương nhân",
+      "B. Có ít nhất một thương nhân",
+      "C. Cá nhân",
+      "D. Có thể là cá nhân hoặc thương nhân"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 199,
+    "cau_hoi": "Việc chứng thực một thông điệp điện tử bằng ............là để cho người nhận thông điệp đó hay bên thứ ba biết được nguồn gốc của thông điệp cũng như ý chí của bên đưa ra thông điệp đó",
+    "options": [
+      "A. Mã khoá bí mật",
+      "B. Mã khoá công khai",
+      "C. Chữ kí số",
+      "D. Cơ quan chứng thực"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 200,
+    "cau_hoi": "Người nắm giữ...............của vận đơn điện tử có thể ra lệnh giao hàng, chuyển quyền sở hữu hàng hoá cho bên thứ ba, chỉ định hoặc thay thế người nhận hàng, nhìn chung có đầy đủ các quyền mà người nắm giữ vận đơn giấy có được",
+    "options": [
+      "A. Khoá công cộng",
+      "B. Khoá bí mật",
+      "C. Chữ kí điện tử",
+      "D. Hệ thống Bolero"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 201,
+    "cau_hoi": "Sự khác biệt giữa hợp đồng truyền thống và hợp đồng điện tử thể hiện rõ nhất ở",
+    "options": [
+      "A. Đối tượng của hợp đồng",
+      "B. Nội dung của hợp đồng",
+      "C. Chủ thể của hợp đồng",
+      "D. Hình thức của hợp đồng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 202,
+    "cau_hoi": "Điều gì là đồng nhất giữa hợp đồng điện tử và hợp đồng truyền thống?",
+    "options": [
+      "A. Sử dụng chữ kí bằng tay và sử dụng chữ kí điện tử",
+      "B. Chữ ký",
+      "C. Thời điểm kí của hai bên gần nhau và cách xa nhau",
+      "D. Nội dung hợp đồng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 203,
+    "cau_hoi": "Việc kí kết hợp đồng điện tử là quá trình thiết lập, đàm phán, kí kết và duy trì các hợp đồng hoàn toàn ở dạng thông điệp điện tử. Đây là khái niệm về giao kết hợp đồng điện tử trong",
+    "options": [
+      "A. Luật giao dịch điện tử TMĐT của Việt nam",
+      "B. Luật mẫu về TMĐT Uncitral",
+      "C. Nhóm nghiên cứu thuộc uỷ ban châu âu về hợp đồng TMĐT",
+      "D. OECD"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 204,
+    "cau_hoi": "Hợp đồng điện tử là hợp đồng được giao kết thông qua các phương tiện điện tử, trong đó hợp đồng hoặc một phần của hợp đồng được thiết lập dưới dạng thông điệp điện tử. Đây là khái niệm hợp đồng điện tử trong",
+    "options": [
+      "A. Luật giao dịch thương mại điện tử của Việt nam",
+      "B. Luật mẫu về thương mại điện tử Uncitral",
+      "C. Nhóm nghiên cứu thuộc uỷ ban châu âu về hợp đồng trong TMĐT",
+      "D. OECD"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 205,
+    "cau_hoi": "Để thực hiện các giao dịch điện tử B2B các bên cần có bằng chứng đảm bảo chữ kí trong hợp đồng điện tử chính là của bên đối tác mình giao dịch, để đảm bảo như vậy cần",
+    "options": [
+      "A. Có cơ quan quản lý nhà nước đảm bảo",
+      "B. Có tổ chức quốc tế có uy tín đảm bảo",
+      "C. Có ngân hàng lớn, có tiềm lực tài chính, uy tín lớn đảm bảo",
+      "D. Có tổ chức trung gian, có uy tín, có khả năng tài chính đảm bảo"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 206,
+    "cau_hoi": "Chỉ ra hoạt động chưa hoàn hảo trong TMĐT",
+    "options": [
+      "A. Hỏi hàng",
+      "B. Chào hàng",
+      "C. Xác nhận",
+      "D. Hợp đồng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 207,
+    "cau_hoi": "Lợi ích cơ bản nhất của Internet banking là gì?",
+    "options": [
+      "A. Xây dựng lòng trung thành và gia tăng lợi nhuận cho khách hàng",
+      "B. Tăng mức độ thuận tiện trong giao dịch của khách hàng",
+      "C. Tạo điều kiện cung ứng thêm các dịch vụ cho khách hàng",
+      "D. Tiết kiệm chi phí giao dịch"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 208,
+    "cau_hoi": "Người mua/chủ thẻ, ngân hàng của người mua/ngân hàng phát hành thẻ, ngân hàng của người bán, người bán/tổ chức chấp nhận thanh toán thẻ, tổ chức cung cấp dịch vụ thanh toán điện tử là các bên liên quan đến giao dịch thương mại điện tử nào?",
+    "options": [
+      "A. Rút tiền mặt từ máy ATM để thanh toán khi mua hàng",
+      "B. Mua hàng và thanh toán bằng thẻ tại siêu thị",
+      "C. Mua hàng và thanh toán bằng thẻ tín dụng tại cửa hàng",
+      "D. Mua hàng và thanh toán bằng thẻ tín dụng qua Internet"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 209,
+    "cau_hoi": "Khi thực hiện thanh toán các hóa đơn tiền điện, điện thoại, internet bằng cách vào các website của những nhà cung cấp dịch vụ trên và nhập vào đó thông tin tài khoản để thanh toán, đây là hình thức thanh toán điện tử gì?",
+    "options": [
+      "A. Cổng thanh toán hóa đơn trực tuyến - bill consolidator",
+      "B. Thanh toán hóa đơn trực tuyến - biller direct",
+      "C. Thẻ tín dụng ảo - virtual credit card",
+      "D. Ngân hàng điện tử - online banking"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 210,
+    "cau_hoi": "Giỏ mua hàng điện tử KHÔNG nhất thiết phải có chức năng nào dưới đây?",
+    "options": [
+      "A. Tính toán giá, lập hóa đơn",
+      "B. Tìm kiếm sản phẩm",
+      "C. Lựa chọn, thêm, bớt sản phẩm",
+      "D. Liên kết đến phần mềm thanh toán điện tử"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 211,
+    "cau_hoi": "Sự khác biệt lớn nhất giữa Thẻ tín dụng (credit card) và Thẻ ghi nợ (debit card) là",
+    "options": [
+      "A. Khả năng thanh toán trong giao dịch qua Internet (mua hàng qua mạng)",
+      "B. Khả năng chi tiêu bị giới hạn",
+      "C. Khả năng thanh toán trong các giao dịch truyền thống (tại siêu thị, cửa hàng...)",
+      "D. Khả năng rút tiền từ các máy ATM"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 212,
+    "cau_hoi": "Công ty bán sản phẩm hay dịch vụ trực tuyến, sử dụng thẻ tín dụng là công cụ thanh toán được gọi là gì?",
+    "options": [
+      "A. Nhà cung cấp dịch vụ - processor.",
+      "B. Ngân hàng thông báo - acquiring bank.",
+      "C. Người bán - merchant.",
+      "D. Ngân hàng phát hành - issuing bank."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 213,
+    "cau_hoi": "Một loại thẻ thanh toán cho phép chủ thẻ sử dụng một khoản tiền để thanh toán với giới hạn nhất định do công ty cấp thẻ đưa ra và thường yêu cầu một tỷ suất lợi nhuận khá cao đối với những khoản thanh toán không được trả đúng hạn. Đây là loại thẻ nào?",
+    "options": [
+      "A. Thẻ ghi nợ - debit card.",
+      "B. Thẻ tín dụng - credit card.",
+      "C. Thẻ thanh toán điện tử - e-payment card.",
+      "D. Thẻ mua hàng - charge card."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 214,
+    "cau_hoi": "Một người sử dụng thẻ để mua một số sách trên mạng. Các khoản thanh toán bị trừ trực tiếp từ tài khoản tiền gửi của ông đặt tại ngân hàng Vietcombank. Trong trường hợp này, ông sử dụng loại thẻ nào?",
+    "options": [
+      "A. Thẻ tín dụng - credit card.",
+      "B. Thẻ ghi nợ - debit card.",
+      "C. Thẻ mua hàng - charge card.",
+      "D. Ví điện tử - e-wallet."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 215,
+    "cau_hoi": "Yếu tố nào không phải lợi ích của dịch vụ ngân hàng điện tử ?",
+    "options": [
+      "A. Truy cập các thông tin về tài khoản và các giao dịch đã thực hiện",
+      "B. Thanh toán các hóa đơn trực tuyến",
+      "C. Truy cập mọi nơi, mọi lúc",
+      "D. Tương tác trực tiếp với nhân viên ngân hàng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 216,
+    "cau_hoi": "Quá trình chuyển tiền từ tài khoản của người mua sang tài khoản của người bán được gọi là gì?",
+    "options": [
+      "A. Thanh toán - settlement.",
+      "B. Phê duyệt - approval.",
+      "C. Mua hàng - procurement.",
+      "D. Xác thực - authorization."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 217,
+    "cau_hoi": "Dịch vụ kết nối người bán hàng, khách hàng và các ngân hàng liên quan để thực hiện các giao dịch thanh toán điện tử được gọi là gì?",
+    "options": [
+      "A. Người bán - merchant.",
+      "B. Ngân hàng phát hành - issuing bank.",
+      "C. Ngân hàng thông báo - acquiring bank.",
+      "D. Dịch vụ thanh toán trực tuyến - payment processing service."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 218,
+    "cau_hoi": "Chỉ ra yếu tố KHÔNG cùng loại với các yếu tố khác",
+    "options": [
+      "A. ATM",
+      "B. EFT",
+      "C. ACH",
+      "D. EDI"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 219,
+    "cau_hoi": "Một loại thẻ thanh toán không có giới hạn nhất định, chủ thẻ phải trả các khoản chi tiêu, mua sắm hàng tháng. Đây là loại thẻ nào",
+    "options": [
+      "A. Thẻ tín dụng",
+      "B. Thẻ mua hàng",
+      "C. Thẻ thanh toán điện tử",
+      "D. Thẻ ghi nợ"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 220,
+    "cau_hoi": "Một loại thẻ thanh toán cho phép chủ thẻ rút tiền trực tiếp từ tài khoản tiền gửi của mình tại ngân hàng. Đây là loại thẻ nào",
+    "options": [
+      "A. Thẻ ghi nợ",
+      "B. Thẻ thanh toán điện tử",
+      "C. Thẻ mua hàng",
+      "D. Thẻ tín dụng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 221,
+    "cau_hoi": "Phương tiện thanh toán điện tử được dùng phổ biến nhất",
+    "options": [
+      "A. Thẻ tín dụng",
+      "B. Thẻ ghi nợ",
+      "C. Thẻ thông minh",
+      "D. Tiền điện tử"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 222,
+    "cau_hoi": "Chỉ ra yếu tố không phải là lợi thế của Online Banking?",
+    "options": [
+      "A. Thanh toán hoá đơn qua mạng",
+      "B. Truy cập mọi lúc",
+      "C. Giao tiếp trực tiếp với nhân viên",
+      "D. Xem chi tiết các giao dịch đã thực hiện"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 223,
+    "cau_hoi": "Đâu không phải là hình thức thanh toán điện tử?",
+    "options": [
+      "A. Thẻ tín dụng",
+      "B. Ví điện tử",
+      "C. Trả tiền mặt",
+      "D. Thư tín dụng L/C"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 224,
+    "cau_hoi": "Thực hiện hợp đồng điện tử là",
+    "options": [
+      "A. Là quá trình đàm phán, tạo lập và ký kết hợp đồng",
+      "B. Bao gồm thanh toán, phân phối hàng hóa, xử lý chứng từ điện tử,...",
+      "C. Là quá trình ký kết và thanh toán, phân phối hàng hóa,...",
+      "D. Cả ba phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 225,
+    "cau_hoi": "Khẳng định nào sau đây là sai về ví điện tử",
+    "options": [
+      "A. Ví điện tử dùng để thanh toán cho các giao dịch mua sắm trên mạng",
+      "B. Không cho phép đăng ký thẻ tín dụng",
+      "C. Ví điện tử trở vô hiệu khi tài khoản ngân hàng vô hiệu",
+      "D. Cả ba phương án trên đều sai"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 226,
+    "cau_hoi": "Đâu không phải là yêu cầu của chữ ký số",
+    "options": [
+      "A. Xác thực chủ thể",
+      "B. Tránh giả mạo chủ thể",
+      "C. Kiểm soát thay đổi văn bản sau khi ký",
+      "D. Chữ ký số giống nhau trên các văn bản ký khác nhau"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 227,
+    "cau_hoi": "Hợp đồng điện tử cần phải sử dụng chữ ký số là vì",
+    "options": [
+      "A. Vấn đề mạo danh giao dịch",
+      "B. Vấn đề bí mật giao dịch",
+      "C. Vấn đề an toàn giao dịch",
+      "D. Cả ba phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 228,
+    "cau_hoi": "Khi có rủi ro trong thanh toán điện tử, đối tượng nào là người phải chịu mọi phí tổn?",
+    "options": [
+      "A. Nhà cung cấp dịch vụ xử lý thanh toán qua thẻ tín dụng",
+      "B. Người mua hàng",
+      "C. Người bán hàng",
+      "D. Ngân hàng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 229,
+    "cau_hoi": "Thẻ tín dụng là thẻ nào trong các phương án sau",
+    "options": [
+      "A. Là thẻ cho phép chủ thẻ chi tiêu tới một hạn mức tín dụng nhất định",
+      "B. Là thẻ chi tiêu dựa trên số dư tài khoản thẻ hay tài khoản tiền gửi",
+      "C. Là thẻ cho phép chủ thẻ chi tiêu và tiến hành thanh toán các khoản chi tiêu đó ngay lập tức.",
+      "D. Không phương án nào đúng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 230,
+    "cau_hoi": "Hình thức thanh toán nào sau đây có thể không sử dụng tài khoản ngân hàng",
+    "options": [
+      "A. Thẻ tín dụng",
+      "B. Ví điện tử",
+      "C. Thẻ mua hàng",
+      "D. Cổng thanh toán điện tử"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 231,
+    "cau_hoi": "Quy trình cơ bản để thực hiện một giao dịch mua hàng qua mạng thông qua Website của khách hàng là",
+    "options": [
+      "A. Kết nối, đặt hàng, thỏa thuận, thanh toán, giao hàng",
+      "B. Đặt hàng, kết nối, thỏa thuận, thanh toán, giao hàng",
+      "C. Đặt hàng, thỏa thuận, kết nối, thanh toán, giao hàng",
+      "D. Thỏa thuận, đặt hàng, kết nối, thanh toán, giao hàng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 232,
+    "cau_hoi": "Theo Luật giao dịch điện tử Việt Nam (Đ17): Thời điểm gửi thông điệp dữ liệu là thời điểm thông điệp dữ liệu này nhập vào hệ thống thông tin....",
+    "options": [
+      "A. Nằm trong sự kiểm soát của người nhận và người gửi",
+      "B. Dưới sự kiểm soát của người khởi tạo",
+      "C. Nằm ngoài sự kiểm soát của người khởi tạo",
+      "D. Dưới sự kiểm soát của người nhận"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 233,
+    "cau_hoi": "Nội dung gì của hợp đồng điện tử không khác với hợp đồng truyền thống",
+    "options": [
+      "A. Địa chỉ các bên",
+      "B. Quy định về thời gian, địa điểm của giao dịch",
+      "C. Quy định về thời gian, địa điểm hình thành hợp đồng",
+      "D. Quy định về các hình thức thanh toán điện tử"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 234,
+    "cau_hoi": "Đâu là hình thức của hợp đồng điện tử",
+    "options": [
+      "A. Mua sách qua mạng",
+      "B. Đặt vé máy bay",
+      "C. Đấu giá trực tuyến",
+      "D. Cả ba phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 235,
+    "cau_hoi": "Yếu tố nào không thuộc quy trình xác nhận chữ kí điện tử?",
+    "options": [
+      "A. Thông điệp nhận được",
+      "B. Khoá bí mật của người ký",
+      "C. Bản rút gọn của thông điệp",
+      "D. Kết quả so sánh hai bản tóm lược"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 236,
+    "cau_hoi": "Sự khác biệt giữa hợp đồng truyền thống và điện tử thể hiện rõ nhất ở điểm nào?",
+    "options": [
+      "A. Đối tượng của hợp đồng",
+      "B. Nội dung của hợp đồng",
+      "C. Chủ thể của hợp đồng",
+      "D. Hình thức của hợp đồng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 237,
+    "cau_hoi": "Hợp đồng điện tử không được hình thành qua dạng nào sau đây?",
+    "options": [
+      "A. Hình thành qua giao dịch tự động",
+      "B. Hình thành qua Chat",
+      "C. Hình thành qua thư điện tử",
+      "D. Hợp đồng truyền thống được đưa lên Web"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 238,
+    "cau_hoi": "Hợp đồng điện tử không khác với hợp đồng truyền thống ở điểm nào?",
+    "options": [
+      "A. Được pháp luật thừa nhận",
+      "B. Quy định về thời gian, địa điểm của giao dịch",
+      "C. Quy định về chữ ký, con dấu",
+      "D. Phương tiện thực hiện giao kết"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 239,
+    "cau_hoi": "Để kiểm tra tính xác thực chữ ký số của người gửi thì người nhận cần sử dụng khóa nào?",
+    "options": [
+      "A. Khóa công khai của người nhận",
+      "B. Khóa bí mật của người nhận",
+      "C. Khóa bí mật của người gửi",
+      "D. Khóa công khai của người gửi"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 240,
+    "cau_hoi": "Quá trình \"mở phong bì số\" trong giao dịch điện tử sử dụng chữ ký số thì cần sử dụng khóa nào?",
+    "options": [
+      "A. Khóa công khai của người nhận",
+      "B. Khóa bí mật của người nhận",
+      "C. Khóa công khai của người gửi",
+      "D. Khóa bí mật của người gửi"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 241,
+    "cau_hoi": "Quá trình \"dán phong bì số\" trong giao dịch điện tử sử dụng chữ ký số thì cần sử dụng khóa nào?",
+    "options": [
+      "A. Khóa công khai của người nhận",
+      "B. Khóa bí mật của người nhận",
+      "C. Khóa công khai của người gửi",
+      "D. Khóa bí mật của người gửi"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 242,
+    "cau_hoi": "Để ký lên văn bản điện tử do mình tạo ra thì người gửi cần sử dụng khóa nào?",
+    "options": [
+      "A. Khóa bí mật của người nhận",
+      "B. Khóa công khai của người nhận",
+      "C. Khóa bí mật của người gửi",
+      "D. Khóa công khai của người gửi"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 243,
+    "cau_hoi": "Điểm khác biệt giữa hợp đồng truyền thống được đưa lên Web và Hợp đồng điện tử hình thành qua thư điện tử?",
+    "options": [
+      "A. Hợp đồng do một bên soạn sẵn",
+      "B. Sử dụng chữ ký số",
+      "C. Thanh toán điện tử",
+      "D. Nội dung của hợp đồng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 244,
+    "cau_hoi": "Website Ebay.com sử dụng hình thức Thương mại điện tử nào ?",
+    "options": [
+      "A. C2C",
+      "B. B2B",
+      "C. B2C",
+      "D. G2C"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 245,
+    "cau_hoi": "Website Bolero.net sử dụng hình thức Thương mại điện tử nào ?",
+    "options": [
+      "A. C2C",
+      "B. B2B",
+      "C. B2C",
+      "D. G2C"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 246,
+    "cau_hoi": "Nội dung của chứng thư số không bao gồm?",
+    "options": [
+      "A. Khóa công khai của thuê bao",
+      "B. Khóa bí mật của thuê bao",
+      "C. Tên của thuê bao",
+      "D. Thời hạn có hiệu lực của chứng thư số"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 247,
+    "cau_hoi": "Chứng thư số là gì?",
+    "options": [
+      "A. Là thông điệp dữ liệu do tổ chức cung cấp dịch vụ chứng thực chữ ký điện tử phát hành nhằm xác nhận tổ chức, cá nhân được chứng thực là người ký chữ ký điện tử.",
+      "B. Là thông tin đi kèm theo dữ liệu (văn bản, hình ảnh, video...) nhằm mục đích xác định người chủ của dữ liệu đó",
+      "C. Là một dạng chứng thư điện tử có sử dụng hệ mật mã bất đối xứng",
+      "D. Là một dạng chứng thư điện tử có sử dụng hệ mật mã đối xứng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 248,
+    "cau_hoi": "Chứng thư điện tử là gì?",
+    "options": [
+      "A. Là thông điệp dữ liệu do tổ chức cung cấp dịch vụ chứng thực chữ ký điện tử phát hành nhằm xác nhận tổ chức, cá nhân được chứng thực là người ký chữ ký điện tử.",
+      "B. Là thông tin đi kèm theo dữ liệu (văn bản, hình ảnh, video...) nhằm mục đích xác định người chủ của dữ liệu đó",
+      "C. Là một dạng chứng thư điện tử có sử dụng hệ mật mã bất đối xứng",
+      "D. Là một dạng chứng thư số có sử dụng hệ mật mã đối xứng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 249,
+    "cau_hoi": "Chữ ký điện tử là gì?",
+    "options": [
+      "A. Là một dạng chữ ký số",
+      "B. Là thông tin đi kèm theo dữ liệu (văn bản, hình ảnh, video...) nhằm mục đích xác định người chủ của dữ liệu đó",
+      "C. Là chữ ký số có sử dụng hệ mật mã bất đối xứng",
+      "D. Là chữ ký số có sử dụng hệ mật mã đối xứng"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 250,
+    "cau_hoi": "Để mã hóa dữ liệu cho hợp đồng điện tử mà chỉ có người nhận có thể giải mã được thì người gửi cần sử dụng khóa nào?",
+    "options": [
+      "A. Khóa bí mật của người nhận",
+      "B. Khóa công khai của người nhận",
+      "C. Khóa bí mật của người gửi",
+      "D. Khóa công khai của người gửi"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 251,
+    "cau_hoi": "Nội dung trên chứng chỉ số (chứng thư số) không có thông tin nào?",
+    "options": [
+      "A. Thông tin về chủ thuê bao",
+      "B. Chữ ký số của cơ quan chứng thực",
+      "C. Khóa bí mật của chủ thuê bao",
+      "D. Thời hạn sử dụng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 252,
+    "cau_hoi": "Chỉ ra yếu tố không phải là lợi ích của hợp đồng điện tử?",
+    "options": [
+      "A. An toàn trong giao dịch, kí kết hợp đồng",
+      "B. Nâng cao năng lực cạnh tranh và hội nhập kinh tế quốc tế",
+      "C. Duy trì quan hệ lâu dài với khách hàng và người cung cấp",
+      "D. Tiền đề thực hiện toàn bộ các giao dịch điện tử qua mạng"
+    ],
+    "dap_an_dung": "C"
+  }, 
+  {
+    "id": 253,
+    "cau_hoi": "Chỉ ra yếu tố không phải là lợi ích của hợp đồng điện tử?",
+    "options": [
+      "A. Tiết kiệm thời gian và chi phí cho các bên tham gia",
+      "B. Tiến tới thế giới tự động hoá trong kinh doanh",
+      "C. Đảm bảo sự an toàn, chính xác, tránh giả mạo",
+      "D. Tăng thêm thị phần cho doanh nghiệp trên thị trường quốc tế"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 254,
+    "cau_hoi": "Hợp đồng điện tử là hợp đồng được giao kết thông qua các phương tiện điện tử, trong đó hợp đồng hoặc một phần của hợp đồng được lập dưới dạng dữ liệu điện tử. Đây là khái niệm hợp đồng điện tử trong .............",
+    "options": [
+      "A. Dự thảo pháp lệnh thương mại điện tử của Việt Nam",
+      "B. Luật mẫu về thương mại điện tử Uncitral",
+      "C. Nhóm nghiên cứu thuộc uỷ ban châu âu về hợp đồng trong TMĐT",
+      "D. OECD"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 255,
+    "cau_hoi": "Chỉ ra mệnh đề không đúng?",
+    "options": [
+      "A. Hợp đồng B2B linh hoạt hơn hợp đồng B2C",
+      "B. Hợp đồng điện tử phụ thuộc vào máy tính và các phần mềm lập và hiển thị nó",
+      "C. Người mua trong hợp đồng điện tử nhiều khi không thể nhận được hàng",
+      "D. Hợp đồng điện tử được kí giữa người và phần mềm máy tính"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 256,
+    "cau_hoi": "Sự khác biệt giữa hợp đồng truyền thống và điện tử thể hiện rõ nhất ở",
+    "options": [
+      "A. Đối tượng của hợp đồng",
+      "B. Nội dung của hợp đồng",
+      "C. Chủ thể của hợp đồng",
+      "D. Hình thức của hợp đồng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 257,
+    "cau_hoi": "Các bước ký kết hợp đồng B2C",
+    "options": [
+      "A. Lựa chọn cách thức mua hàng, Đăng ký thành viên, Tìm kiếm lựa chọn sản phẩm, Lựa chọn phương thức thanh toán, Cung cấp các thông tin giao nhận hàng",
+      "B. Đăng ký thành viên, Tìm kiếm lựa chọn sản phẩm, Lựa chọn cách thức mua hàng, Lựa chọn phương thức thanh toán, Cung cấp các thông tin giao nhận hàng",
+      "C. Lựa chọn cách thức mua hàng, Đăng ký thành viên, Lựa chọn phương thức thanh toán, Tìm kiếm lựa chọn sản phẩm, Cung cấp các thông tin giao nhận hàng",
+      "D. Cung cấp các thông tin giao nhận hàng, Lựa chọn phương thức thanh toán, Đăng ký thành viên, Tìm kiếm lựa chọn sản phẩm, Lựa chọn cách thức mua hàng."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 258,
+    "cau_hoi": "Theo Luật giao dịch điện tử Việt Nam: Giao dịch điện tử là giao dịch được thực hiện bằng ...",
+    "options": [
+      "A. Phương tiện điện tử",
+      "B. Phương tiện điện tử và mạng viễn thông",
+      "C. Máy tính và các phương tiện điện tử",
+      "D. Máy tính và internet"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 259,
+    "cau_hoi": "Các giai đoạn của qui trình mua hàng B2B",
+    "options": [
+      "A. Tìm kiếm thông tin, Đánh giá, Mua hàng, Hoạt động sau mua hàng",
+      "B. Đấu giá, làm hợp đồng, thanh toán, nhận hàng",
+      "C. Trả giá, làm hợp đồng, thanh toán, nhận hàng",
+      "D. Tìm kiếm thông tin, làm hợp đồng, thanh toán, nhận hàng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 260,
+    "cau_hoi": "Tài liệu nào sau đây không được coi là hợp đồng điện tử",
+    "options": [
+      "A. Đơn đặt hàng trên các website B2C",
+      "B. Email thống nhất về các nội dung mua hàng, thanh toán, vận chuyển và nhận hàng giữa bên mua và bên bán",
+      "C. Catalog giới thiệu sản phẩm của doanh nghiệp được khách hàng tải về để xem",
+      "D. Phiếu mua hàng được hình thành qua các giao dịch tự động trên website thương mại điện tử có xác nhận của khách hàng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 261,
+    "cau_hoi": "Đâu không phải là đặc điểm của hợp đồng điện tử",
+    "options": [
+      "A. Hình thức thể hiện bằng thông điệp dữ liệu",
+      "B. Hợp đồng điện tử tạo ra, truyền gửi và lưu trữ bởi các phương tiện điện tử",
+      "C. Phạm vi ký kết rộng, có tính phức tạp về kỹ thuật, công nghệ",
+      "D. Các ban ký kết phải gặp nhau trực tiếp"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 262,
+    "cau_hoi": "Theo Luật giao dịch điện tử Việt Nam: Hợp đồng điện tử là",
+    "options": [
+      "A. Hợp đồng được thiết lập dưới dạng thông tin được tạo ra, được gửi đi, được nhận và được lưu trữ bằng phương tiện điện tử",
+      "B. Hợp đồng mà các bên tham gia phải có chữ ký điện tử và sử dụng các phương tiện điện tử để thực hiện",
+      "C. Hợp đồng giữa doanh nghiệp và doanh nghiệp có sử dụng các phương tiện điện tử để thực hiện",
+      "D. Hợp đồng giữa doanh nghiệp và cá nhân có sử dụng các phương tiện điện tử để thực hiện"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 263,
+    "cau_hoi": "Yếu tố nào được sử dụng để xác thực một chữ ký số?",
+    "options": [
+      "A. Khóa riêng của người nhận",
+      "B. Khóa công khai của người gửi",
+      "C. Khóa riêng của người gửi",
+      "D. Khóa công khai của người nhận"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 264,
+    "cau_hoi": "Yếu tố nào được sử dụng để tạo ra một chữ ký số?",
+    "options": [
+      "A. Khóa riêng của người nhận",
+      "B. Khóa công khai của người gửi",
+      "C. Khóa bí mật của người gửi",
+      "D. Khóa công khai của người nhận"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 265,
+    "cau_hoi": "Đâu không phải là yêu cầu của chữ ký số",
+    "options": [
+      "A. Xác thực chủ thể",
+      "B. Tránh giả mạo chủ thể",
+      "C. Nội dung văn bản thay đổi sau khi ký",
+      "D. Chữ ký số giống nhau trên các văn bản ký khác nhau"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 266,
+    "cau_hoi": "Các tổ chức nào dưới đây không cung cấp dịch vụ chữ ký số",
+    "options": [
+      "A. VNPT-CA, Bkav-CA, Viettel-CA",
+      "B. FPT-CA, Newtel-CA, SAFE-CA",
+      "C. MISA-CA, CMC-CA, FASTCA",
+      "D. Các doanh nghiệp cung cấp phần mềm"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 267,
+    "cau_hoi": "Trong việc tạo lập, xác thực chữ ký số, hệ mật được sử dụng để mã hoá và xác thực là",
+    "options": [
+      "A. Hệ mật mã khoá đối xứng.",
+      "B. Hệ mật mã khoá công khai.",
+      "C. Hệ mật mã khoá công khai và hệ mật mã khoá đối xứng.",
+      "D. Hệ mật mã khoá công khai hoặc hệ mật mã khoá đối xứng"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 268,
+    "cau_hoi": "Theo Luật Giao dịch điện tử năm 2005, hành vi nào sau đây KHÔNG bị cấm",
+    "options": [
+      "A. Cản trở việc lựa chọn sử dụng giao dịch điện tử; cản trở hoặc ngăn chặn trái phép quá trình truyền, gửi, nhận thông điệp dữ liệu.",
+      "B. Thay đổi, xoá, huỷ, giả mạo, sao chép, tiết lộ, hiển thị, di chuyển trái phép một phần hoặc toàn bộ thông điệp dữ liệu.",
+      "C. Tạo ra hoặc phát tán chương trình phần mềm làm rối loạn, thay đổi, phá hoại hệ thống điều hành hoặc có hành vi khác nhằm phá hoại hạ tầng công nghệ về giao dịch điện tử.",
+      "D. Người giao dịch có quyền tự nguyện lựa chọn sử dụng phương tiện điện tử để thực hiện giao dịch. Các bên tự thỏa thuận về việc lựa chọn loại công nghệ để thực hiện giao dịch điện tử."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 269,
+    "cau_hoi": "Theo Luật Giao dịch điện tử năm 2005",
+    "options": [
+      "A. Giao dịch điện tử là thanh toán hoá đơn trên các phương tiện điện tử",
+      "B. Giao dịch điện tử là giao dịch được thực hiện bằng phương tiện điện tử",
+      "C. Giao dịch điện tử là ký kết hợp đồng trên các phương tiện điện tử",
+      "D. Giao dịch điện tử là đàm phán, thương thảo, thống nhất trên các phương tiện điện tử"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 270,
+    "cau_hoi": "Website Chotot.vn thuộc loại hình thương mại điện tử nào",
+    "options": [
+      "A. C2C",
+      "B. B2C",
+      "C. B2B",
+      "D. Chứa đựng cả ba loại hình trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 271,
+    "cau_hoi": "Website shopee.vn thuộc hình thức thương mại điện tử nào",
+    "options": [
+      "A. Sàn của người mua",
+      "B. Sàn của người bán",
+      "C. Sàn trung gian",
+      "D. Cổng thông tin tích hợp"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 272,
+    "cau_hoi": "Đâu là tên của Website mà tại đó các doanh nghiệp có thể tiến hành các hoạt động thương mại từ quảng cáo, giới thiệu hàng hoá, mua - bán, ký kết hợp đồng, thanh toán.vv...?",
+    "options": [
+      "A. Các giao dịch qua mạng.",
+      "B. Chợ điện tử, cửa hàng ảo.",
+      "C. Trung tâm thương mại điện tử.",
+      "D. Sàn giao dịch điện tử B2B."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 273,
+    "cau_hoi": "Để phát triển TMĐT cần phải có những yêu tố thuộc nhóm nào?",
+    "options": [
+      "A. Internet có khả năng truyền tải các nội dung đa phương tiện.",
+      "B. Cơ sở pháp lý đầy đủ, đảm bảo an toàn bảo mật thông tin.",
+      "C. Internet băng rộng; pháp lý đầy đủ; an toàn bảo mật thông tin đảm bảo.",
+      "D. Nội dung các Website phong phú, đa dạng, dễ sử dụng."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 274,
+    "cau_hoi": "Một giao dịch thương mại điện tử, được thực hiện theo trình tự của phương án nào?",
+    "options": [
+      "A. Yêu cầu; đàm phán; thực hiện; phản hồi.",
+      "B. Yêu cầu; thực hiện; đàm phán; phản hồi.",
+      "C. Yêu cầu; phản hồi; thực hiện; đàm phán.",
+      "D. Yêu cầu; đàm phán; ký kết; kết thúc."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 275,
+    "cau_hoi": "Chỉ ra yếu tố quan trọng nhất đối với một website?",
+    "options": [
+      "A. Mua tên miền và dịch vụ hosting",
+      "B. Trang trí website",
+      "C. Thiết kế website",
+      "D. Tổ chức các nội dung website, Bảo trì và cập nhật thông tin"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 276,
+    "cau_hoi": "Hệ thống Online Shops trong TMĐT là nhóm đối tượng nào dưới đây?",
+    "options": [
+      "A. Nơi giao dịch giữa bên mua, bên bán trên mạng Internet.",
+      "B. Hệ thống các cửa hàng, siêu thị.",
+      "C. Hệ thống Website bán hàng trực tuyến trên mạng Internet.",
+      "D. Các trung gian ảo; môi giới kinh doanh và tiêu dùng ảo; các siêu thị ảo."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 277,
+    "cau_hoi": "Ích lợi khi doanh nghiệp tham gia Thương mại điện tử là phương án nào dưới đây?",
+    "options": [
+      "A. Mở ra nhiều kênh bán hàng mới, nhiều đối tác mới...",
+      "B. Tăng chi phí sản xuất; nhiều kênh bán hàng mới, có nhiều hợp đồng...",
+      "C. Mở ra nhiều kênh bán hàng mới, nhiều hợp đồng, giảm chi phí nhân lực...",
+      "D. Giảm chi phí sản xuất; chi phí nhân lực...."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 278,
+    "cau_hoi": "Yếu tố nào tác động trực tiếp nhất đến sự phát triển TMĐT ?",
+    "options": [
+      "A. Nhận thức của người dân",
+      "B. Cơ sở pháp lý, Chính sách phát triển TMĐT",
+      "C. Trình độ dân trí",
+      "D. Các chương trình đào tạo về TMĐT"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 279,
+    "cau_hoi": "Trong các giao dịch thương mại điện tử có ít nhất mấy chủ thể tham gia?",
+    "options": [
+      "A. Một chủ thể tham gia.",
+      "B. Ba chủ thể tham gia.",
+      "C. Bốn chủ thể tham gia.",
+      "D. Không xác định tùy từng phiên giao dịch."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 280,
+    "cau_hoi": "Đặc trưng cơ bản của Thương mại điện tử là đặc trưng nào dưới đây?",
+    "options": [
+      "A. Các giao dịch hoạt động trên phạm vi toàn cầu; các chủ thể cần thiết phải tiếp xúc với nhau, cần đàm phán, ký kết hợp đồng trực tiếp với nhau.",
+      "B. Các giao dịch hoạt động trên phạm vi toàn cầu; các chủ thể không đòi hỏi tiếp xúc với nhau.",
+      "C. Các giao dịch hoạt động trên phạm vi toàn cầu; các chủ thể phải tiếp xúc với nhau, cần phải gặp nhau để đàm phán, ký kết hợp đồng.",
+      "D. Các giao dịch hoạt động chỉ trong một quốc gia, các chủ thể không đòi hỏi tiếp xúc với nhau."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 281,
+    "cau_hoi": "Doanh nghiệp sử dụng Website để thực hiện các giao dịch mua bán hàng hóa và dịch vụ. Các giao dịch này thuộc loại giao dịch nào dưới đây?",
+    "options": [
+      "A. Giao dịch Thương mại điện tử.",
+      "B. Các giao dịch thương mại truyền thống.",
+      "C. Các giao dịch mua - bán hàng hóa và dịch vụ.",
+      "D. Giao dịch trao đổi hàng hóa."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 282,
+    "cau_hoi": "Các website so sánh cho phép khách hàng thực hiện những gì?",
+    "options": [
+      "A. Tìm giá tốt nhất của một sản phẩm nhất định giữa những người cung cấp là thành viên của site",
+      "B. Tìm giá tốt nhất của sản phẩm trên Internet",
+      "C. Đưa ra quyết định tốt nhất để mua một sản phẩm",
+      "D. Xác định xem một sản phẩm có được định giá hợp lý hay không"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 283,
+    "cau_hoi": "Chỉ ra yếu tố không phải là lợi thế của online catalogue đối với catalogue truyền thống?",
+    "options": [
+      "A. Đòi hỏi kĩ năng về tin học",
+      "B. Cá biệt hoá đơn giản",
+      "C. Dễ cập nhật",
+      "D. Có khả năng so sánh dễ dàng hơn"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 284,
+    "cau_hoi": "Chỉ ra yếu tố không phải là yêu cầu của chợ điện tử B2B?",
+    "options": [
+      "A. Máy chủ",
+      "B. Phần cứng và phần mềm bảo mật",
+      "C. Phần mềm hỗ trợ bên bán và bên mua",
+      "D. Mạng nội bộ và ngoại bộ riêng"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 285,
+    "cau_hoi": "Hotwire.com cung cấp sản phẩm phù hợp với các nhu cầu đặc biệt của khách hàng với mức giá thấp nhất. Đây là ví dụ của mô hình",
+    "options": [
+      "A. Mua hàng theo nhóm (grouppurchasing)",
+      "B. Đấu thầu trực tuyến (electronic tendering/reverse auction)",
+      "C. Khách hàng tự đưa ra mức giá mong muốn (name your own price model)",
+      "D. Tìm mức giá tốt nhất (find-the-best-price model)"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 286,
+    "cau_hoi": "Dell Computers cho phép khách hàng thiết kế máy tính phù hợp với các nhu cầu cụ thể của họ. Đây là tính năng nào nào?",
+    "options": [
+      "A. Cá biệt hóa sản phẩm và dịch vụ (product and service customization)",
+      "B. Tìm giá tốt nhất (find the best price)",
+      "C. Marketing liên kết (affilliate marketing)",
+      "D. Mua hàng theo nhóm (group purchasing)"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 287,
+    "cau_hoi": "Để có thể thành công trong Thương mại điện tử, doanh nghiệp phải tạo được",
+    "options": [
+      "A. Nét đặc trưng riêng",
+      "B. Một website thật đẹp",
+      "C. Bán hàng thật rẻ",
+      "D. Cung cấp thông tin thật nhiều"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 288,
+    "cau_hoi": "Chỉ ra yếu tố không phải lợi ích của TMĐT",
+    "options": [
+      "A. Giảm chi phí, tăng lợi nhuận",
+      "B. Dịch vụ khách hàng tốt hơn",
+      "C. Giao dịch an toàn hơn",
+      "D. Tăng thêm cơ hội mua bán"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 289,
+    "cau_hoi": "Theo cách hiểu chung hiện nay, TMĐT là việc sử dụng.......để tiến hành các hoạt động thương mại",
+    "options": [
+      "A. Internet",
+      "B. Các mạng",
+      "C. Các phương tiện điện tử",
+      "D. Các phương tiện điện tử và mạng Internet"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 290,
+    "cau_hoi": "Chỉ ra hoạt động G2C",
+    "options": [
+      "A. Hành chính điện tử",
+      "B. Mua sắm điện tử",
+      "C. Đấu giá điện tử",
+      "D. Mua bán trên mạng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 291,
+    "cau_hoi": "Trường hợp nào thuộc hoạt động B2E",
+    "options": [
+      "A. Nhân viên sử dụng email của công ty",
+      "B. Nhân viên yêu cầu các văn phòng phẩm qua mạng",
+      "C. Công ty tuyển dụng nhân viên mới qua website của mình",
+      "D. Công ty đặt các biên bản ghi nhớ trên mạng nội bộ"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 292,
+    "cau_hoi": "Chỉ ra hạn chế của TMĐT",
+    "options": [
+      "A. Khả năng hoạt động liên tục 24/7",
+      "B. Liên kết với hệ thống thông tin của nhà cung cấp, nhà phân phối",
+      "C. Yêu cầu về hệ thống phần cứng, phần mềm, nối mạng",
+      "D. Mở rộng thị trường"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 293,
+    "cau_hoi": "B2G là hình thức thương mại điện tử áp dụng cho các giao dịch thương mại giữa",
+    "options": [
+      "A. Khách hàng với doanh nghiệp",
+      "B. Chính phủ với doanh nghiệp",
+      "C. Khách hàng với khách hàng",
+      "D. Doanh nghiệp với chính phủ"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 294,
+    "cau_hoi": "Các việc cần làm để xây dựng một Website cho doanh nghiệp?",
+    "options": [
+      "A. Mua tên miền, mua host",
+      "B. Chuẩn bị nội dung và xây dựng website",
+      "C. Nghiên cứu sơ bộ các website tương tự hiện có trên mạng",
+      "D. Tất cả các câu trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 295,
+    "cau_hoi": "Doanh nghiệp sử dụng các phương tiện điện tử để bán hàng hóa và dịch vụ tới người tiêu dùng; người tiêu dùng thông qua các phương tiện điện tử để lựa chọn, mặc cả, đặt hàng, thanh toán và nhận hàng. Mô hình thương mại điện tử này là mô hình nào trong các mô hình sau?",
+    "options": [
+      "A. B2B",
+      "B. B2C",
+      "C. C2B",
+      "D. C2C"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 296,
+    "cau_hoi": "Chỉ ra sàn giao dịch TMĐT ?",
+    "options": [
+      "A. Báo điện tử dưới hình thức trang thông tin điện tử.",
+      "B. Trang thông tin điện tử tổng hợp.",
+      "C. Trang thông tin điện tử cá nhân",
+      "D. Trang mạng có chuyên mục mua bán, trên đó cho phép người tham gia đăng tin mua bán hàng hóa và dịch vụ"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 297,
+    "cau_hoi": "Trong giai đoạn hiện nay, các website TMĐT B2C của Việt Nam hướng tới mô hình nào?",
+    "options": [
+      "A. Website thương mại điện tử thông vị",
+      "B. Website thương mại điện tử giao dịch",
+      "C. Website thương mại điện tử liên kết",
+      "D. Website thương mại điện tử tương tác"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 298,
+    "cau_hoi": "Đối với các công ty đã có website giới thiệu sản phẩm, để phát triển hoạt động thương mại điện tử hơn nữa, nhiệm vụ nào sau đây quan trọng nhất?",
+    "options": [
+      "A. Không cần làm gì thêm",
+      "B. Bổ sung các chức năng bảo mật và thanh toán",
+      "C. Tăng cường quảng bá, giới thiệu website, bổ sung các chức năng hỗ trợ giao dịch điện tử",
+      "D. Liên kết website với đối tác, cơ quan quản lý"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 299,
+    "cau_hoi": "Chỉ ra ví dụ thành công điển hình của mô hình thương mại điện tử e-marketplace",
+    "options": [
+      "A. www.ecvn.gov.vn",
+      "B. www.vnemart.com",
+      "C. www.jetro.go.jp",
+      "D. www.alibaba.com"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 300,
+    "cau_hoi": "Các website xúc tiến và hỗ trợ kinh doanh cần nhất các chức năng nào?",
+    "options": [
+      "A. Thông tin thương mại",
+      "B. Tìm kiếm đối tác, bán hàng, người mua, người bán",
+      "C. Đăng nhập, chào mua, chào bán",
+      "D. Giới thiệu các doanh nghiệp uy tín"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 301,
+    "cau_hoi": "Các chức năng cơ bản nhất của các sàn giao dịch điện tử như Alibaba.com, ec21.com, vnemart.com... là gì ?",
+    "options": [
+      "A. Kết nối người mua và người bán",
+      "B. Hỗ trợ doanh nghiệp xúc tiến thương mại",
+      "C. Cung cấp cơ chế để doanh nghiệp giao dịch, mua bán",
+      "D. Tất cả các chức năng trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 302,
+    "cau_hoi": "Website eBay cho phép các cá nhân đấu giá trực tuyến qua mạng, đây là mô hình thương mại điện tử nào?",
+    "options": [
+      "A. B2B",
+      "B. B2C",
+      "C. C2C",
+      "D. P2P"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 303,
+    "cau_hoi": "Website dell.com thuộc mô hình nào?",
+    "options": [
+      "A. B2B",
+      "B. B2G",
+      "C. C2B",
+      "D. C2C"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 304,
+    "cau_hoi": "Yếu tố nào là lợi ích quan trọng nhất của thương mại điện tử",
+    "options": [
+      "A. Giảm chi phí",
+      "B. Tăng lợi ích xã hội",
+      "C. Mở rộng thị trường",
+      "D. An toàn"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 305,
+    "cau_hoi": "Đâu là điều kiện cần để phát triển thương mại điện tử",
+    "options": [
+      "A. Hạ tầng công nghệ",
+      "B. Hạ tầng pháp lý",
+      "C. Kỹ năng sử dụng công nghệ của người dân",
+      "D. Cả ba phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 306,
+    "cau_hoi": "Việc các doanh nghiệp chia sẻ thông tin qua mạng với nhau để phối hợp sản xuất hiệu quả được thực hiện trong mô hình nào?",
+    "options": [
+      "A. Giai đoạn thương mại điện tử thông tin",
+      "B. Giai đoạn thương mại điện tử giao dịch",
+      "C. Giai đoạn thương mại điện tử cộng tác",
+      "D. Giai đoạn thương mại điện tử tích hợp"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 307,
+    "cau_hoi": "Điều kiện cơ bản nhất đảm bảo thành công của các mô hình kinh doanh Sàn giao dịch điện tử B2B",
+    "options": [
+      "A. Nhiều lĩnh vực kinh doanh",
+      "B. Nhiều thành viên tham gia",
+      "C. Tạo ra được ít lợi ích cho các doanh nghiệp thành viên",
+      "D. Cung cấp nhiều dịch vụ, tiện ích cho các doanh nghiệp"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 308,
+    "cau_hoi": "Người ta có thể thực hiện các giao dịch thương mại điện tử thông qua dịch vụ",
+    "options": [
+      "A. World Wide Web",
+      "B. Email",
+      "C. Chat",
+      "D. Cả ba phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 309,
+    "cau_hoi": "ABC là một hiệp hội giúp các thành viên của mình mua sắm với giá thấp hơn khi mua số lượng lớn. Mô hình kinh doanh mà ABC đang sử dụng là mô hình gì?",
+    "options": [
+      "A. Mua sắm theo nhóm",
+      "B. Đấu giá trực tuyến",
+      "C. Khách hàng quen thuộc",
+      "D. Khách hàng tự định giá"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 310,
+    "cau_hoi": "Công ty XYZ bán hàng hoá cho các khách hàng cá nhân qua kênh thương mại điện tử, mô hình nào được công ty sử dụng?",
+    "options": [
+      "A. B2B",
+      "B. B2C",
+      "C. C2C",
+      "D. G2C"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 311,
+    "cau_hoi": "Yếu tố nào không phải là hạn chế của thương mại điện tử?",
+    "options": [
+      "A. Một số khách hàng thích kiểm tra hàng hoá thực khi mua",
+      "B. Tốc độ đường truyền Internet ngày càng nhanh hơn",
+      "C. Vấn đề an ninh còn ít được chú ý và đang trong giai đoạn xây dựng",
+      "D. Các phần mềm ứng dụng thay đổi thường xuyên"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 312,
+    "cau_hoi": "Công ty XYZ có dịch vụ giúp các cá nhân bán hàng cho các cá nhân khác và thu một khoản phí trên các giao dịch được thực hiện. Mô hình kinh doanh thương mại điện tử nào được công ty sử dụng?",
+    "options": [
+      "A. B2B",
+      "B. B2C",
+      "C. C2B",
+      "D. C2C"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 313,
+    "cau_hoi": "TMĐT mang lại lợi ích cho chủ thể nào sau đây?",
+    "options": [
+      "A. Khách hàng",
+      "B. Doanh nghiệp",
+      "C. Nhà nước",
+      "D. Ba phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 314,
+    "cau_hoi": "Hoạt động nào không thể thực hiện được bằng các phương tiện điện tử?",
+    "options": [
+      "A. Thương lượng",
+      "B. Giao hàng",
+      "C. Đặt hàng",
+      "D. Thanh toán"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 315,
+    "cau_hoi": "Đâu là lợi ích của TMĐT so với thương mại truyền thống?",
+    "options": [
+      "A. Chi phí giao dịch giảm",
+      "B. Cơ hội kinh doanh cao hơn",
+      "C. Khả năng mở rộng quy mô kinh doanh",
+      "D. Tất cả các phương án"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 316,
+    "cau_hoi": "Khẳng định nào sau đây sai?",
+    "options": [
+      "A. Chuyển giao hàng hóa là hoạt động không thể được thực hiện bằng phương tiện điện tử",
+      "B. Các chủ thể trong TMĐT không nhất thiết phải biết nhau",
+      "C. Zalo là dịch vụ thông tin có thể được sử dụng để thực hiện hoạt động TMĐT",
+      "D. Hoạt động TMĐT tiềm ẩn nhiều rủi ro hơn thương mại truyền thống"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 317,
+    "cau_hoi": "Khẳng định nào sau đây sai?",
+    "options": [
+      "A. Toàn bộ các hoạt động trong giao dịch TMĐT được thực hiện bằng phương tiện điện tử",
+      "B. Một phần các hoạt động trong giao dịch TMĐT được thực hiện bằng phương tiện điện tử",
+      "C. Trong TMĐT, thanh toán không nhất thiết được thực hiện bằng phương tiện điện tử",
+      "D. Trong TMĐT, đặt hàng không nhất thiết được thực hiện bằng phương tiện điện tử"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 318,
+    "cau_hoi": "Thương mại điện tử là các hoạt động thương mại được thực hiện thông qua?",
+    "options": [
+      "A. Internet",
+      "B. Truyền hình",
+      "C. Điện thoại",
+      "D. Phương tiện điện tử"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 319,
+    "cau_hoi": "Phương tiện điện tử nào sau đây hỗ trợ khả năng tương tác mạnh nhất cho các bên trong Thương mại điện tử?",
+    "options": [
+      "A. Truyền hình",
+      "B. Internet",
+      "C. Điện thoại cố định",
+      "D. Fax"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 320,
+    "cau_hoi": "Hoạt động nào sau đây có thể thực hiện thông qua thương mại điện tử?",
+    "options": [
+      "A. Đặt hàng",
+      "B. Thanh toán",
+      "C. Giao hàng",
+      "D. Tất cả các hoạt động trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 321,
+    "cau_hoi": "Mô hình nào không phải giao dịch cơ bản trong Thương mại điện tử",
+    "options": [
+      "A. B2B",
+      "B. B2C",
+      "C. C2C",
+      "D. B2E"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 322,
+    "cau_hoi": "Chỉ ra yếu tố không phải là lợi ích của Thương mại điện tử",
+    "options": [
+      "A. Khách hàng có nhiều sự lựa chọn hơn",
+      "B. Tăng phúc lợi xã hội",
+      "C. Khung pháp lý mới, hoàn chỉnh hơn",
+      "D. Tiếp cận nhiều thị trường mới hơn"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 323,
+    "cau_hoi": "Thương mại điện tử là việc ứng dụng các phương tiện điện tử và công nghệ thông tin nhằm tự động hoá quá trình và các nghiệp vụ kinh doanh. Đây là TMĐT nhìn từ góc độ",
+    "options": [
+      "A. Truyền thông",
+      "B. Kinh doanh",
+      "C. Dịch vụ",
+      "D. Mạng Internet"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 324,
+    "cau_hoi": "Mô hình thương mại điện tử nào còn được gọi là bán lẻ trực tuyến?",
+    "options": [
+      "A. B2C",
+      "B. C2B",
+      "C. G2C",
+      "D. B2B"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 325,
+    "cau_hoi": "Website B2B toàn cầu của tập đoàn thương mại điện tử Alibaba là?",
+    "options": [
+      "A. Taobao.com",
+      "B. AliExpress.com",
+      "C. Tmall.com",
+      "D. Alibaba.com"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 326,
+    "cau_hoi": "Chỉ ra yếu tố không phải lợi ích của thương mại điện tử?",
+    "options": [
+      "A. Người bán giảm chi phí bán hàng",
+      "B. Người mua được trải nghiệm sản phẩm trước khi mua",
+      "C. Không giới hạn về thời gian giao dịch",
+      "D. Người mua có nhiều ưu đãi về giá"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 327,
+    "cau_hoi": "Yếu tố nào không là đặc trưng của thương mại điện tử?",
+    "options": [
+      "A. Người mua và người bán giao dịch trên Internet, không tiếp xúc trực tiếp",
+      "B. Thị trường không bị giới hạn không gian và thời gian",
+      "C. Không cần bên thứ ba",
+      "D. Hàng hoá không phải qua nhiều trung gian phân phối"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 328,
+    "cau_hoi": "Thương mại điện tử là",
+    "options": [
+      "A. Việc tiến hành các hoạt động thương mại dựa trên mạng Internet",
+      "B. Việc tiến hành các hoạt động thương mại dựa trên mạng truyền hình",
+      "C. Việc tiến hành các hoạt động thương mại dựa trên mạng điện thoại",
+      "D. Việc tiến hành các hoạt động thương mại dựa trên các phương tiện điện tử và mạng truyền thông"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 329,
+    "cau_hoi": "Công ty T mở một sàn giao dịch B2B cho phép các doanh nghiệp tham gia quảng cáo, giới thiệu sản phẩm dịch vụ và giao dịch với khách hàng qua sàn giao dịch này. Công ty T nên lựa chọn phương thức nào phù hợp nhất để vừa thu hút thành viên và vừa có doanh thu",
+    "options": [
+      "A. Thu phí tham gia sàn giao dịch",
+      "B. Thu phí sử dụng các dịch vụ gia tăng",
+      "C. Thu phí quảng cáo đối với các thành viên",
+      "D. Thu phí trên các giao dịch thành công giữa các thành viên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 330,
+    "cau_hoi": "Sàn giao dịch điện tử B2B là",
+    "options": [
+      "A. Là website trên đó các công ty tiến hành niêm yết cổ phiếu của mình",
+      "B. Là website thương mại điện tử cho phép các thương nhân, tổ chức, cá nhân không phải chủ sở hữu hoặc người quản lý website có thể tiến hành bán hàng hóa cung ứng các dịch vụ trên đó",
+      "C. Là website mà các công ty giao bán hàng hóa, dịch vụ của mình",
+      "D. Là website mà các công ty đấu giá hàng hóa, dịch vụ của mình"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 331,
+    "cau_hoi": "Các mô hình kinh doanh chủ yếu trong thương mại điện tử B2B là",
+    "options": [
+      "A. Nhà cung cấp dịch vụ, Nhà môi giới giao dịch, Trung gian thông tin, Phân phối điện tử, Sàn giao dịch điện tử",
+      "B. Bất động sản, Chứng khoán, Trung gian thông tin, Phân phối điện tử",
+      "C. Du lịch, dịch vụ đặt vé, đào tạo",
+      "D. Giải trí, thể thao, sức khỏe, chăm sóc sắc đẹp"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 332,
+    "cau_hoi": "Điều nào sau đây KHÔNG đúng về B2B",
+    "options": [
+      "A. B2B là giao dịch thương mại như trao đổi tiền lấy hàng hóa hoặc dịch vụ được tính hành giữa các doanh nghiệp (với nghĩa rộng hơn là hai tổ chức) thông qua mạng internet, các mạng extranet, intranet hoặc các mạng riêng",
+      "B. B2B là mô hình thương mại điện tử giữa doanh nghiệp và cá nhân",
+      "C. Các giao dịch trong B2B có thể được tiến hành giữa một doanh nghiệp và các thành viên thuộc chuỗi cung ứng của doanh nghiệp, giữa doanh nghiệp và chính phủ, giữa một doanh nghiệp với bất kì một doanh nghiệp nào khác",
+      "D. B2B là mô hình kinh doanh thương mại điện tử trong đó giao dịch xảy ra trực tiếp giữa các doanh nghiệp với nhau. Giao dịch của các công ty với nhau thường được bắt đầu từ các giao tiếp điện tử, trong đó có giao tiếp qua các sàn giao dịch điện tử: tư vấn, báo giá, thành lập hợp đồng, và quá trình mua bán hàng hóa giữa hai bên"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 333,
+    "cau_hoi": "Website mà tại đó các doanh nghiệp có thể tiến hành các hoạt động thương mại từ quảng cáo, giới thiệu hàng hoá, dịch vụ tới trao đổi thông tin, ký kết hợp đồng, thanh toán... được gọi là",
+    "options": [
+      "A. Website bán lẻ",
+      "B. Sàn giao dịch điện tử B2B",
+      "C. Chợ điện tử",
+      "D. Trung tâm thương mại điện tử"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 334,
+    "cau_hoi": "Một hãng thỏa thuận các cá nhân có ảnh hưởng về việc đăng các đường link tới cộng đồng và từ đó trả phí hoa hồng, thì đó là mô hình doanh thu",
+    "options": [
+      "A. Doanh thu bán hàng",
+      "B. Doanh thu quảng cáo",
+      "C. Doanh thu đăng ký",
+      "D. Doanh thu liên kết"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 335,
+    "cau_hoi": "Các doanh nghiệp, cá nhân, tổ chức muốn tham gia các hoạt động trên sàn giao dịch điện tử phải",
+    "options": [
+      "A. Đăng ký với nhà quản lý sàn giao dịch",
+      "B. Đăng ký với 1 doanh nghiệp bán hàng trên đó",
+      "C. Đăng ký với 1 doanh nghiệp mua hàng trên đó",
+      "D. Đăng ký với cơ quan nhà nước"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 336,
+    "cau_hoi": "Cơ quan quản lý nhà nước phụ trách cấp giấy phép hoạt động sàn giao dịch điện tử hiện nay là",
+    "options": [
+      "A. Bộ Tài chính",
+      "B. Bộ Công Thương",
+      "C. Bộ Lao động - Thương binh và Xã hội",
+      "D. Bộ Kế hoạch và Đầu tư"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 337,
+    "cau_hoi": "Đâu KHÔNG phải là điều kiện bắt buộc để đăng ký sàn giao dịch thương mại điện tử",
+    "options": [
+      "A. Có tư cách pháp nhân đồng thời có ngành nghề kinh doanh phù hợp với nội dung kinh doanh của website.",
+      "B. Có tên đăng ký hợp lý theo quy định, các tài liệu chứng thực tư cách pháp nhân",
+      "C. Có quy chế hoạt động cho website phù hợp, có mẫu hợp đồng cung cấp dịch vụ trên sàn giao dịch điện tử với khách hàng",
+      "D. Có nguồn vốn điều lệ rất lớn"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 338,
+    "cau_hoi": "Mô hình doanh thu theo đó một công ty nhận phí cho việc giới thiệu khách hàng từ website của mình đến website của công ty khác là ví dụ về",
+    "options": [
+      "A. Phí đăng ký (subcription fee)",
+      "B. Doanh thu bán hàng (sales)",
+      "C. Phí liên kết (affiliate fee)",
+      "D. Phí giao dịch (transaction fee)"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 339,
+    "cau_hoi": "Chỉ ra hạn chế của đấu giá",
+    "options": [
+      "A. Quy mô thị trường",
+      "B. Đa dạng hoá sản phẩm chào bán",
+      "C. Có nguy cơ giả mạo",
+      "D. Bán hàng linh hoạt"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 340,
+    "cau_hoi": "Chính phủ điện tử KHÔNG gồm hoạt động nào dưới đây",
+    "options": [
+      "A. Cung cấp các tiện ích cho mọi công dân",
+      "B. Bán hàng hoá và dịch vụ",
+      "C. Cung cấp các mẫu form của nhà nước",
+      "D. Cung cấp cổng truy cập vào thông tin của Chính phủ"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 341,
+    "cau_hoi": "Tổ chức nào đã đưa ra các hướng dẫn cụ thể về ứng dụng Internet vào Kinh doanh quốc tế",
+    "options": [
+      "A. WTO",
+      "B. OECD",
+      "C. UNCTAD",
+      "D. APEC"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 342,
+    "cau_hoi": "Chỉ ra mệnh đề SAI",
+    "options": [
+      "A. Website là phương pháp không dễ dàng để sản phẩm được biết đến trên thế giới",
+      "B. Xây dựng website dễ hơn việc cập nhật, duy trì và phát triển website",
+      "C. Các trung gian thương mại sẽ bị loại bỏ khi thương mại điện tử ra đời và phát triển",
+      "D. Các rủi ro trong thanh toán bằng thẻ tín dụng do người bán chịu"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 343,
+    "cau_hoi": "TMĐT làm giảm chu kỳ của các hoạt động sau, ngoại trừ",
+    "options": [
+      "A. Sự thoả mãn của khách hàng",
+      "B. Các chiến lược marketing",
+      "C. Vòng đời sản phẩm",
+      "D. Thời gian tung sản phẩm ra thị trường"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 344,
+    "cau_hoi": "Chỉ ra yếu tố KHÔNG phải là lợi ích của Thương mại điện tử",
+    "options": [
+      "A. Khách hàng có nhiều sự lựa chọn hơn",
+      "B. Các doanh nghiệp có thể giao dịch dễ dàng hơn",
+      "C. Khách hàng và sự riêng tư của họ được bảo vệ tốt hơn",
+      "D. Doanh nghiệp tiếp cận nhiều thị trường mới hơn"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 345,
+    "cau_hoi": "Các website xúc tiến và hỗ trợ kinh doanh cần nhất các chức năng nào?",
+    "options": [
+      "A. Thông tin thương mại",
+      "B. Tìm kiếm đối tác, bán hàng, người mua, người bán",
+      "C. Đăng nhập, chào mua, chào bán",
+      "D. Giới thiệu các doanh nghiệp uy tín"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 346,
+    "cau_hoi": "Trong mô hình giao dịch sau đây, các bước được tiến hành như thế nào là đúng?",
+    "options": [
+      "A. Đặt hàng, thanh toán, liên hệ đối tác, giao hàng",
+      "B. Đặt hàng, thanh toán, giao hàng, xử lý hàng trả lại",
+      "C. Đặt hàng, thanh toán, gửi đơn hàng, giao hàng",
+      "D. Liên hệ đối tác, đặt hàng, thanh toán, giao hàng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 347,
+    "cau_hoi": "Điều kiện cơ bản nhất đảm bảo thành công của các mô hình kinh doanh Sàn giao dịch điện tử B2B",
+    "options": [
+      "A. Nhiều lĩnh vực kinh doanh",
+      "B. Nhiều thành viên tham gia",
+      "C. Tạo ra được nhiều lợi ích cho các doanh nghiệp thành viên",
+      "D. Cung cấp nhiều dịch vụ, tiện ích cho các doanh nghiệp"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 348,
+    "cau_hoi": "Chỉ ra yếu tố KHÔNG phải lợi ích của Thương mại điện tử",
+    "options": [
+      "A. Giảm chi phí, tăng lợi nhuận",
+      "B. Dịch vụ khách hàng tốt hơn",
+      "C. Giao dịch an toàn hơn",
+      "D. Tăng thêm cơ hội mua, bán"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 349,
+    "cau_hoi": "Website nào sau đây KHÔNG phải là website B2C",
+    "options": [
+      "A. Thế giới di động: https://www.thegioididong.com/",
+      "B. Media Smart: https://mediamart.vn/",
+      "C. Alibaba: https://www.alibaba.com/",
+      "D. Điện máy xanh: https://www.dienmayxanh.com/"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 350,
+    "cau_hoi": "Thương mại mạng xã hội là",
+    "options": [
+      "A. Sử dụng mạng xã hội để đăng các thông tin về các sự kiện của công ty, doanh nghiệp",
+      "B. Là một phần của thương mại điện tử, sử dụng các trang web mạng xã hội như Facebook, Instagram và Twitter,.. làm phương tiện để quảng bá và mua bán sản phẩm và dịch vụ.",
+      "C. Sử dụng mạng xã hội để tăng tương tác với website thương mại điện tử của công ty, của doanh nghiệp",
+      "D. Là việc sử dụng mạng xã hội như một công cụ quản trị kinh doanh"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 351,
+    "cau_hoi": "Website B2C là",
+    "options": [
+      "A. Website cho phép doanh nghiệp và khách hàng có thể tiến hành việc mua bán sản phẩm/ dịch vụ trực tuyến",
+      "B. Website để doanh nghiệp triển khai các vấn đề tiếp thị về hàng hóa, sản phẩm, dịch vụ của mình nhằm tăng bán hàng tại các cửa hàng, đại lý.",
+      "C. Website để doanh nghiệp triển khai các hoạt động hợp tác với doanh nghiệp khác để tăng doanh thu.",
+      "D. Website cho phép các doanh nghiệp quảng bá thông tin về sản phẩm của mình bằng các banner trên đó"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 352,
+    "cau_hoi": "Các nhà sản xuất, như Dell, Nike, Lego, Godiva và Sony bán hàng trực tuyến trực tiếp từ các website công ty đến các khách hàng cá nhân. Đây là mô hình bán lẻ điện tử",
+    "options": [
+      "A. Mô hình nhà bán lẻ theo đơn đặt hàng qua thư tín chuyển sang trực tuyến",
+      "B. Mô hình bán hàng trực tiếp từ các nhà sản xuất",
+      "C. Nhà bán lẻ điện tử thuần túy.",
+      "D. Nhà bán lẻ hỗn hợp"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 353,
+    "cau_hoi": "Đâu không phải là sự khác biệt giữa thương mại điện tử và thương mại truyền thống",
+    "options": [
+      "A. Giảm sai sót và tăng chất lượng dịch vụ",
+      "B. Giảm mức dự trữ và chi phí liên quan dự trữ, hạ giá thành",
+      "C. Loại bỏ các nhà phân phối và những người bán lẻ, xung đột kênh",
+      "D. Chi phí giao dịch thấp, cải tiến chất lượng sản phẩm"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 354,
+    "cau_hoi": "Đâu không phải là lợi ích của thương mại điện tử B2B",
+    "options": [
+      "A. Giảm sai sót và tăng chất lượng dịch vụ",
+      "B. Giảm mức dự trữ và chi phí liên quan dự trữ, hạ giá thành",
+      "C. Loại bỏ các nhà phân phối và những người bán lẻ, xung đột kênh",
+      "D. Chi phí giao dịch thấp, cải tiến chất lượng sản phẩm"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 355,
+    "cau_hoi": "Website https://tongcuc.customs.gov.vn/ cho phép các doanh nghiệp thực hiện các dịch vụ công trực tuyến trong lĩnh vực Hải quan là website thương mại điện tử",
+    "options": [
+      "A. B2C",
+      "B. B2B",
+      "C. G2B",
+      "D. B2E"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 356,
+    "cau_hoi": "Một website cho phép các doanh nghiệp đăng bán sản phẩm, hàng hoá cho người tiêu dùng cá nhân và hộ gia đình là website thương mại điện tử",
+    "options": [
+      "A. B2C",
+      "B. B2B",
+      "C. B2E",
+      "D. B2G"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 357,
+    "cau_hoi": "Một website cho phép các doanh nghiệp chào hàng, mua bán, ký kết hợp đồng với nhau là website thương mại điện tử",
+    "options": [
+      "A. B2C",
+      "B. B2B",
+      "C. B2E",
+      "D. B2G"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 358,
+    "cau_hoi": "Phương tiện nào sau đây không phải là phương tiện được sử dụng trong thương mại điện tử",
+    "options": [
+      "A. Máy Fax, Điện thoại",
+      "B. Máy tính, internet",
+      "C. Truyền hình, tivi",
+      "D. Biển quảng cáo trên đường cao tốc"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 359,
+    "cau_hoi": "Trong các phát biểu về địa chỉ IP sau, phát biểu nào đúng?",
+    "options": [
+      "A. Địa chỉ IP cho biết loại máy tính kết nối vào mạng",
+      "B. Mỗi máy tính tham gia mạng Internet phải có một địa chỉ duy nhất được gọi là địa chỉ IP",
+      "C. Các máy tính tham gia vào mạng Internet có thể có cùng địa chỉ IP",
+      "D. Các máy tính tham gia vào mạng Internet không cần địa chỉ IP"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 360,
+    "cau_hoi": "Những yếu tố nào sau đây liên quan tới việc lựa chọn kiến trúc mạng?",
+    "options": [
+      "A. Số lượng máy tính trong mạng",
+      "B. Tốc độ truyền thông trong mạng",
+      "C. Địa điểm lắp đặt và khả năng tài chính",
+      "D. Cả 3 phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 361,
+    "cau_hoi": "Các trang Web bắt đầu bởi https:// trước tên miền có nghĩa là gì?",
+    "options": [
+      "A. Trang Web lừa đảo",
+      "B. Trang Web bảo mật kém",
+      "C. Trang Web của cơ quan chính phủ",
+      "D. Trang Web có tính bảo mật cao"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 362,
+    "cau_hoi": "Giao thức để duyệt Web là giao thức nào sau đây?",
+    "options": [
+      "A. SMTP",
+      "B. FTP",
+      "C. HTTP",
+      "D. POP3"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 363,
+    "cau_hoi": "WWW là viết tắt của thuật ngữ tiếng Anh nào?",
+    "options": [
+      "A. World Wide Web",
+      "B. Web World Wide",
+      "C. Wide Web World",
+      "D. Không có phương án nào"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 364,
+    "cau_hoi": "Các quy tắc điều khiển, quản lý việc truyền thông máy tính được gọi là",
+    "options": [
+      "A. Các vạt mạng tin",
+      "B. Các dịch vụ",
+      "C. Các giao thức",
+      "D. Các hệ điều hành mạng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 365,
+    "cau_hoi": "Giao thức để gửi email trên ứng dụng Outlook là",
+    "options": [
+      "A. TCP/IP",
+      "B. FTP",
+      "C. SMTP",
+      "D. POP3"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 366,
+    "cau_hoi": "Trong các phát biểu sau, phát biểu nào không đúng?",
+    "options": [
+      "A. Tên miền dùng để thay thế cho địa chỉ IP",
+      "B. Sử dụng giao thức HTTP để duyệt Web",
+      "C. Có thể truy cập tới trang Web thông qua tên miền và địa chỉ IP",
+      "D. URL bắt đầu là https:// là các trang không an toàn về bảo mật"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 367,
+    "cau_hoi": "Máy chủ phục vụ Web còn được gọi là?",
+    "options": [
+      "A. Web Server",
+      "B. Server",
+      "C. Database Server",
+      "D. Web Service"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 368,
+    "cau_hoi": "Hypertext là gì?",
+    "options": [
+      "A. Các từ hay cụm từ màu xanh có gạch dưới",
+      "B. Các từ hay cụm từ có màu riêng biệt",
+      "C. Các từ hay cụm từ mang các liên kết tới các trang web khác",
+      "D. Các hình vẽ"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 369,
+    "cau_hoi": "Đâu là thứ tự đúng của các tầng trong mô hình TCP/IP (từ dưới lên)?",
+    "options": [
+      "A. Truy cập mạng, Liên mạng, Ứng dụng, Giao vận",
+      "B. Truy cập mạng, Ứng dụng, Giao vận, Liên mạng",
+      "C. Truy cập mạng, Liên mạng, Giao vận, Ứng dụng",
+      "D. Truy cập mạng, Giao vận, Liên mạng, Ứng dụng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 370,
+    "cau_hoi": "Ngôn ngữ nào sau đây, cho phép soạn thảo Website thương mại điện tử?",
+    "options": [
+      "A. Microsoft word",
+      "B. WordPad.",
+      "C. Ngôn ngữ đánh dấu siêu văn bản.",
+      "D. Các ngôn ngữ lập trình."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 371,
+    "cau_hoi": "Hệ thống tên miền được tổ chức theo cấu trúc nào?",
+    "options": [
+      "A. Ngang hàng",
+      "B. Phân cấp hình cây",
+      "C. Không có cấu trúc rõ ràng",
+      "D. Cấu trúc lớp"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 372,
+    "cau_hoi": "Giao thức truyền tải siêu văn bản HTTP là viết tắt của từ nào?",
+    "options": [
+      "A. Hyper-text Transform Protocol",
+      "B. Hyper-text Transfer Protocol",
+      "C. Hyper-text Transport Protocol",
+      "D. Hyper-text Transit Protocol"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 373,
+    "cau_hoi": "Thế nào là mạng Internet?",
+    "options": [
+      "A. Là mạng các máy tính trong nội bộ một công ty",
+      "B. Là mạng kết nối các máy tính trên toàn cầu sử dụng bộ giao thức TCP/IP",
+      "C. Có hai máy tính kết nối qua đường điện thoại tạo thành mạng Internet.",
+      "D. Mạng điện thoại"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 374,
+    "cau_hoi": "Một thông điệp từ máy tính chuyển sang máy tính khác qua mạng được chia thành",
+    "options": [
+      "A. các URL",
+      "B. các gói tin (packets)",
+      "C. các siêu văn bản (hyper-documents)",
+      "D. các khung (frames)"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 375,
+    "cau_hoi": "Giao thức dùng để truyền các tập tin được viết tắt là",
+    "options": [
+      "A. HTTP",
+      "B. ISP",
+      "C. URL",
+      "D. FTP*"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 376,
+    "cau_hoi": "URL là gì?",
+    "options": [
+      "A. Địa chỉ trên Word Wide Web",
+      "B. Một hình vẽ trên World Wide Web",
+      "C. Tập hợp các phím bấm trên bàn phím",
+      "D. Một phần trên màn hình máy tính"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 377,
+    "cau_hoi": "Mạng trải rộng ở mức một thành phố lớn được gọi là",
+    "options": [
+      "A. ISDN",
+      "B. MAN",
+      "C. LAN",
+      "D. NIC"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 378,
+    "cau_hoi": "Các số sau số nào được coi là địa chỉ IP đúng trên mạng máy tính.",
+    "options": [
+      "A. 129.168.43.1",
+      "B. 10.1.1.256",
+      "C. 127.0.1",
+      "D. 255.255.255.256"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 379,
+    "cau_hoi": "Chọn phát biểu đúng về dịch vụ thư điện tử (E- mail)",
+    "options": [
+      "A. Là phương thức truyền tập tin từ máy này đến máy khác trên mạng.",
+      "B. Là dịch vụ cho phép truy cập đến hệ thống máy tính khác trên mạng.",
+      "C. Là dịch vụ cho phép gửi và nhận thư điện tử.",
+      "D. Là hình thức hội thoại trực tiếp trên Internet."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 380,
+    "cau_hoi": "Siêu liên kết Hyperlink là gì?",
+    "options": [
+      "A. Là một thành phần trong một trang Web liên kết đến vị trí khác trên cùng trang Web đó hoặc liên kết đến một trang Web khác",
+      "B. Là nội dung được thể hiện trên trình duyệt Web (Web Browser)",
+      "C. Là địa chỉ của 1 trang Web.",
+      "D. Tất cả các câu trên đều sai."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 381,
+    "cau_hoi": "Môi trường truyền thông nào sau đây không bị ảnh hưởng bởi sóng điện từ?",
+    "options": [
+      "A. Cáp quang",
+      "B. Cáp UTP",
+      "C. Cáp đồng trục",
+      "D. Tất cả các phương án trên"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 382,
+    "cau_hoi": "Giao thức HTTPS là giao thức truyền thông được sử dụng để?",
+    "options": [
+      "A. Truyền siêu văn bản (HyperText)",
+      "B. Truy cập dịch vụ thông tin WWW (World Wide Web)",
+      "C. Truyền siêu văn bản (HyperText) có sử dụng kỹ thuật bảo mật thông tin",
+      "D. Truyền tệp tin trên Internet có sử dụng kỹ thuật an toàn thông tin"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 383,
+    "cau_hoi": "Phần mềm nào sau đây sử dụng mô hình máy chủ/máy khách (server/client) để trao đổi thông tin?",
+    "options": [
+      "A. Trao đổi thông tin qua Zalo",
+      "B. Trao đổi thông tin qua Viber",
+      "C. Trao đổi thông tin qua Facebook Messenger",
+      "D. Tất cả các phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 384,
+    "cau_hoi": "Tên miền dùng để làm gì ?",
+    "options": [
+      "A. Định danh cho một máy tính hoặc một thiết bị trên mạng",
+      "B. Định vị cho một máy tính hoặc một thiết bị trên mạng",
+      "C. Thay thế địa chỉ IP khi truy cập thông tin trên mạng máy tính",
+      "D. Tất cả các phương án trên"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 385,
+    "cau_hoi": "Khẳng định nào sau đây đúng?",
+    "options": [
+      "A. Mỗi máy tính chỉ sử dụng duy nhất một địa chỉ IP",
+      "B. Tại thời điểm xác định, mỗi máy tính chỉ sử dụng duy nhất một địa chỉ IP",
+      "C. Mỗi địa chỉ IP ứng với duy nhất một tên miền",
+      "D. Mỗi tên miền có thể ứng với nhiều địa chỉ IP khác nhau"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 386,
+    "cau_hoi": "POP3 là giao thức truyền thông được sử dụng để?",
+    "options": [
+      "A. Tải thư điện tử từ máy chủ (server) xuống máy trạm (client)",
+      "B. Trao đổi thư điện tử giữa máy chủ (server) và máy trạm (client)",
+      "C. Trao đổi thư điện tử giữa các máy chủ (server)",
+      "D. Tất cả các phương án trên đều đúng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 387,
+    "cau_hoi": "Giao thức truyền thông mạng máy tính là gì?",
+    "options": [
+      "A. Là tập các quy tắc truyền thông trên mạng máy tính",
+      "B. Là phần mềm trao đổi thông tin trên mạng máy tính",
+      "C. Là dịch vụ trao đổi thông tin trên mạng máy tính",
+      "D. Là chuẩn giao tiếp trên Internet"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 388,
+    "cau_hoi": "Công nghệ điện toán đám mây (cloud computing) sử dụng công cụ nào sau đây?",
+    "options": [
+      "A. Máy chủ",
+      "B. Web",
+      "C. Internet",
+      "D. Tất cả các công cụ trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 389,
+    "cau_hoi": "HTML (HyperText Markup Language) là gì?",
+    "options": [
+      "A. Là ngôn ngữ đánh dấu siêu văn bản",
+      "B. Là tệp tin sử dụng trong dịch vụ WWW (World Wide Web)",
+      "C. Là giao thức sử dụng trong dịch vụ WWW (World Wide Web)",
+      "D. Là giao thức sử dụng trong dịch vụ E - Mail"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 390,
+    "cau_hoi": "MicroSoft Outlook là phần mềm có chức năng nào sau đây?",
+    "options": [
+      "A. Máy chủ thư điện tử (Mailserver)",
+      "B. Máy khách thư điện tử (Mailclient)",
+      "C. Là phần mềm quản lý thông tin cá nhân của Microsoft dùng để: nhận, gửi, tổng hợp email, quản lý như lịch, ghi chú, tạo lời nhắc, cuộc hẹn",
+      "D. Các phương án trên đều sai"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 391,
+    "cau_hoi": "Mozilla Firefox là phần mềm có chức năng nào sau đây?",
+    "options": [
+      "A. Máy chủ Web (Webserver)",
+      "B. Trình duyệt Web (WebBrowser)",
+      "C. Máy khách Web (Webclient)",
+      "D. Các phương án trên đều sai"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 392,
+    "cau_hoi": "Máy chủ Web có đặc điểm là?",
+    "options": [
+      "A. Cấu hình mạnh",
+      "B. Khả năng xử lý đa nhiệm tốt",
+      "C. Chạy tốn điện",
+      "D. Cả 3 phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 393,
+    "cau_hoi": "Dịch vụ nào không là dịch vụ của Internet?",
+    "options": [
+      "A. Email",
+      "B. FTP",
+      "C. Ship",
+      "D. Chat"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 394,
+    "cau_hoi": "Trong các phát biểu về dịch vụ thư điện tử (Email) sau, phát biểu nào đúng?",
+    "options": [
+      "A. Thư điện tử, hay thường gọi email là một trong những dịch vụ dùng để gửi và nhận thư qua mạng máy tính.",
+      "B. Email chẳng những có thể truyền gửi được văn bản mà còn có thể truyền được các dạng thông tin khác như hình ảnh, âm thanh, phim dưới dạng các tệp đính kèm.",
+      "C. Các dịch vụ thư điện tử có thể miễn phí hay trả tiền. Hộp thư miễn phí thường hạn chế dung lượng, mức độ an toàn bảo mật thấp.",
+      "D. Cả 3 phương án trên"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 395,
+    "cau_hoi": "ISP là từ viết tắt của?",
+    "options": [
+      "A. Internet Service Provider",
+      "B. Internet Server Provider",
+      "C. Internet Service Procedure",
+      "D. Internet Server Procedure"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 396,
+    "cau_hoi": "URL đại diện cho cụm từ gì?",
+    "options": [
+      "A. Universal Resource Locator",
+      "B. Uniformly Reserved Location",
+      "C. Uniform Resource Locator",
+      "D. Uniform Resource Link"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 397,
+    "cau_hoi": "Khi nhận được yêu cầu sau: tìm thông tin về chủ đề “Internet history”. Chúng ta nên sử dụng cú pháp tìm nào để thu hẹp phạm vi tìm kiếm",
+    "options": [
+      "A. internet OR history",
+      "B. internet AND history",
+      "C. history OR NOT internet",
+      "D. NOT history AND internet"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 398,
+    "cau_hoi": "Khi muốn truy cập vào trang web có địa chỉ www.hvtc.edu.vn, cần đánh vào khung địa chỉ của trình duyệt web như sau",
+    "options": [
+      "A. http://www.hvtc.edu.vn/",
+      "B. ftp://www.hvtc.edu.vn/",
+      "C. mail://www.hvtc.edu.vn/",
+      "D. Tất cả đều đúng."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 399,
+    "cau_hoi": "Một địa chỉ thư điện tử đúng được viết như sau",
+    "options": [
+      "A. webm@ster@abc.edu",
+      "B. nt_ts@sugar.com",
+      "C. an binh@utrix.org",
+      "D. webmaster/pam.org"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 400,
+    "cau_hoi": "Địa chỉ IP v4 nào sau đây không hợp lệ ?",
+    "options": [
+      "A. 192.168.1.1",
+      "B. 192.168.100.1",
+      "C. 192.168.10.123",
+      "D. 192.168.10.369"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 401,
+    "cau_hoi": "TCP/IP được viết tắt từ",
+    "options": [
+      "A. Transmission Control Protocol/ Internet Protocol",
+      "B. Transmission Control Panel/ Internet Protocol.",
+      "C. Transaction Control Prototype/ Internet Prototype.",
+      "D. Transmission Control Protocol/ Internet Prototype."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 402,
+    "cau_hoi": "HTTP là gì?",
+    "options": [
+      "A. Là giao thức truyền siêu văn bản",
+      "B. Là ngôn ngữ để soạn thảo nội dung các trang Web.",
+      "C. Là giao thức truyền tệp tin.",
+      "D. Là địa chỉ của một trang Web."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 403,
+    "cau_hoi": "Trang chủ (home page) là gì?",
+    "options": [
+      "A. Là một trang web đầu tiên của một Website",
+      "B. Là tập hợp các trang web có liên quan đến nhau.",
+      "C. Là địa chỉ của Website trên Internet.",
+      "D. Là một trang Web của một Website"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 404,
+    "cau_hoi": "Để đánh dấu trang (book mark) web, ta dùng tổ hợp phím nào sau đây",
+    "options": [
+      "A. Ctlr +A",
+      "B. Ctlr +B",
+      "C. Ctlr +C",
+      "D. Ctlr +D"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 405,
+    "cau_hoi": "Web Server là gì?",
+    "options": [
+      "A. Là máy chủ cài đặt các dịch vụ, phần mềm để lưu trữ, quản lý các website trên Internet",
+      "B. Là máy tính đang được sử dụng để xem nội dung các trang web",
+      "C. Là một dịch vụ trao đổi thông tin của Internet",
+      "D. Là một máy tính phục vụ trao đổi thông tin trên Internet"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 406,
+    "cau_hoi": "Website nào sau đây không phải mạng xã hội",
+    "options": [
+      "A. Facebook",
+      "B. Instagram",
+      "C. Twitter",
+      "D. Dân trí."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 407,
+    "cau_hoi": "Muốn tìm kiếm chính xác cụm từ khi sử dụng các website tìm kiếm ta phải",
+    "options": [
+      "A. Đặt từ khoá trong cặp dấu nháy đơn ''",
+      "B. Đặt từ khoá trong cặp dấu nháy kép \"\"",
+      "C. Đặt từ khoá trong cặp dấu ngoặc tròn ()",
+      "D. Đặt từ khoá trong cặp dấu ngoặc nhọn {}"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 408,
+    "cau_hoi": "Một người A sử dụng Gmail để gửi email cho người B cũng dùng Gmail, khi đó email sẽ từ máy tính của người A",
+    "options": [
+      "A. Gửi thẳng đến máy tính của người B",
+      "B. Gửi đến máy chủ Gmail và từ máy chủ Gmail gửi đến máy tính của người B",
+      "C. Trên đường truyền đi qua một số máy tính và đến máy tính người B",
+      "D. Đi qua router gần nhất và chuyển đến máy tính người B"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 409,
+    "cau_hoi": "Giao thức Internet cho phép người dùng được sử dụng để cho phép đăng nhập từ xa trên một máy tính khác là",
+    "options": [
+      "A. Giao thức chuyển thư đơn giản (SMTP).",
+      "B. Giao thức truyền tệp (FTP).",
+      "C. Telnet.",
+      "D. Giao thức truyền tải siêu văn bản (HTTP)."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 410,
+    "cau_hoi": "Giao thức Internet cho phép người dùng chuyển tệp từ máy chủ sang máy khách và ngược lại là",
+    "options": [
+      "A. Giao thức chuyển thư đơn giản (SMTP).",
+      "B. Giao thức truyền tệp (FTP).",
+      "C. Telnet.",
+      "D. Giao thức truyền tải siêu văn bản (HTTP)."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 411,
+    "cau_hoi": "Giao thức Internet được sử dụng để chuyển tải nội dung các trang web là",
+    "options": [
+      "A. Giao thức chuyển thư đơn giản (SMTP).",
+      "B. Giao thức truyền tệp (FTP).",
+      "C. Telnet.",
+      "D. Giao thức truyền tải siêu văn bản (HTTP)."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 412,
+    "cau_hoi": "Website bán hàng của doanh nghiệp được lưu trữ tại",
+    "options": [
+      "A. Máy chủ web mà doanh nghiệp thuê để đặt website của mình.",
+      "B. Máy tính của tất cả các khách hàng truy cập web.",
+      "C. Máy tính xác tay cá nhân của chủ doanh nghiệp.",
+      "D. Các máy tính của nhân viên trong doanh nghiệp."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 413,
+    "cau_hoi": "Hệ thống quản lý ánh xạ tên miền và địa chỉ IP trên internet là",
+    "options": [
+      "A. Hệ thống quản lý đường truyền internet",
+      "B. Hệ thống quản lí tên miền (Domain Name System)",
+      "C. Hệ thống quản lý các máy chủ đặt website.",
+      "D. Hệ thống quản lý các tài khoản đăng nhập website."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 414,
+    "cau_hoi": "Đâu là một địa chỉ IPv6 đúng",
+    "options": [
+      "A. 192.168.10.86",
+      "B. 2001:0f68:0000:0000:0000:0000:1986:69af",
+      "C. 192.168.10.301",
+      "D. 2001-0f68-0000-0000-0000-0000-1986-69af."
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 415,
+    "cau_hoi": "Đâu là một địa chỉ IPv4 đúng",
+    "options": [
+      "A. 192.168.10.86",
+      "B. 2001:0f68:0000:0000:0000:0000:1986:69af",
+      "C. 192.168.10.301",
+      "D. 2001-0f68-0000-0000-0000-0000-1986-69af"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 416,
+    "cau_hoi": "Cookies là",
+    "options": [
+      "A. Các file do người dùng tải xuống khi sử dụng trình duyệt.",
+      "B. Là dữ liệu duyệt web được lưu trữ trên trình duyệt.",
+      "C. Các file chứa ảnh, video, âm thanh.",
+      "D. Là một file tạm được tự động tạo ra trong máy tính, mỗi khi người dùng truy cập một trang web nào đó, nó sẽ lưu những thông tin liên quan đến cá nhân như tài khoản đăng nhập để sử dụng cho lần sau"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 417,
+    "cau_hoi": "World Wide Web là khái niệm dùng để chỉ",
+    "options": [
+      "A. Tập hợp các máy tính trên internet.",
+      "B. Tập hợp các máy chủ web trên internet.",
+      "C. Tập hợp các website, dữ liệu, thông tin, phần mềm trên internet.",
+      "D. Tập hợp người dùng web trên internet"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 418,
+    "cau_hoi": "Siêu văn bản",
+    "options": [
+      "A. Là văn bản được chỉnh sửa và được nhà nước quản lí.",
+      "B. Là văn bản thường được tạo ra bởi ngôn ngữ HTML, tích hợp cả văn bản, âm thanh, hình ảnh.",
+      "C. Là văn bản soạn thảo trên máy tính.",
+      "D. Không có khái niệm trên"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 419,
+    "cau_hoi": "Mô hình Client-Server là mô hình.",
+    "options": [
+      "A. Server là máy chủ phục vụ, xử lý tập trung và lưu trữ tập trung",
+      "B. Các máy tính có vai trò như nhau trong mạng",
+      "C. Mạng bus",
+      "D. Mạng hình sao"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 420,
+    "cau_hoi": "Nội dung của một gói tin truyền trên mạng TCP/IP bao gồm.",
+    "options": [
+      "A. Địa chỉ người nhận, địa chỉ người gửi",
+      "B. Địa chỉ người nhận, địa chỉ người gửi, tên người giao dịch, ngày giờ gửi",
+      "C. Địa chỉ người nhận, địa chỉ người gửi, dữ liệu, độ dài và các thông tin liên quan",
+      "D. Chỉ có dữ liệu"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 421,
+    "cau_hoi": "Trong công nghệ chuyển mạch gói của TCP/IP địa chỉ của máy nguồn và máy đích được thêm vào phần nào sau đây của gói dữ liệu.",
+    "options": [
+      "A. Một phần bất kì của gói",
+      "B. Phần tiêu đề của gói",
+      "C. Phần nội dung dữ liệu của gói",
+      "D. Phần đuôi của gói"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 422,
+    "cau_hoi": "Internet là khái niệm dùng để chỉ",
+    "options": [
+      "A. Tập hợp phần cứng kết nối các máy tính trên toàn cầu dùng bộ giao thức TCP/IP.",
+      "B. Tập hợp các phần mềm sử dụng trong phạm vi toàn cầu.",
+      "C. Tập hợp các website trong phạm vi toàn cầu.",
+      "D. Tập hợp các tài liệu có thể trao đổi với nhau trong phạm vi toàn cầu"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 423,
+    "cau_hoi": "Thiết bị nào sau đây trong mạng máy tính dùng để kết nối các máy tính thành mạng LAN",
+    "options": [
+      "A. Router.",
+      "B. Card mạng.",
+      "C. Moderm.",
+      "D. Switch."
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 424,
+    "cau_hoi": "Thiết bị nào sau đây trong mạng máy tính dùng để kết nối máy tính vào mạng internet",
+    "options": [
+      "A. Router.",
+      "B. Card mạng.",
+      "C. Moderm.",
+      "D. Switch."
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 425,
+    "cau_hoi": "Thiết bị nào sau đây trong mạng máy tính dùng để định tuyến và truyền gói tin từ mạng này sang mạng khác có cùng giao thức",
+    "options": [
+      "A. Router.",
+      "B. Card mạng.",
+      "C. Moderm.",
+      "D. Switch."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 426,
+    "cau_hoi": "Hai người cùng Chat với nhau qua mạng bằng phần mềm Zalo, dữ liệu Chat (message) di chuyển như thế nào?",
+    "options": [
+      "A. Message truyền từ máy đang chát đến máy chủ quản lý tên miền rồi quay về máy tính bên kia",
+      "B. Message truyền về máy chủ Zalo và chuyển tiếp đến máy tính bên kia",
+      "C. Message truyền về máy chủ internet Việt Nam và chuyển tiếp về máy tính đang chát",
+      "D. Message di chuyển trực tiếp giữa hai máy tính"
+    ],
+    "dap_an_dung": "B"
+  },
+  {
+    "id": 427,
+    "cau_hoi": "Khẳng định nào sau đây về tên miền là đúng",
+    "options": [
+      "A. Tên miền là định danh cho một máy tính trên mạng",
+      "B. Mỗi máy tính chỉ được thiết lập duy nhất một địa chỉ tên miền",
+      "C. Mỗi tên miền chỉ có thể ứng với một địa chỉ IP tại một thời điểm",
+      "D. Cả ba phương án trên đều đúng"
+    ],
+    "dap_an_dung": "C"
+  },
+  {
+    "id": 428,
+    "cau_hoi": "Khẳng định nào sau đây về giao thức TCP/IP là đúng?",
+    "options": [
+      "A. TCP/IP là giao thức truyền thông có thể sử dụng cho hầu hết mạng máy tính",
+      "B. TCP/IP là giao thức truyền thông chỉ sử dụng cho Internet",
+      "C. TCP/IP là giao thức truyền tệp tin trên mạng",
+      "D. Tất cả các khẳng định trên đều đúng"
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 429,
+    "cau_hoi": "Khẳng định nào về mạng sau đây là đúng?",
+    "options": [
+      "A. Mạng LAN và WAN là hai mạng độc lập với nhau",
+      "B. Mạng GAN và WAN là hai mạng độc lập với nhau",
+      "C. Mạng MAN có phạm vi kết nối các máy tính lớn hơn mạng WAN",
+      "D. Mạng LAN là một thành phần của mạng WAN"
+    ],
+    "dap_an_dung": "D"
+  },
+  {
+    "id": 430,
+    "cau_hoi": "Định nghĩa nào sau đây là đúng và đầy đủ nhất về mạng máy tính",
+    "options": [
+      "A. Mạng máy tính là tập hợp các máy tính được kết nối với nhau nhằm mục đích chia sẻ tài nguyên.",
+      "B. Mạng máy tính là đường truyền kết nối các máy tính với nhau nhằm mục đích chia sẻ tài nguyên.",
+      "C. Mạng máy tính là tập hợp các website kết nối với nhau nhằm mục đích chia sẻ thông tin.",
+      "D. Mạng máy tính là hệ thống cáp mạng kết nối các máy tính với nhau nhằm mục đích chia sẻ tài nguyên."
+    ],
+    "dap_an_dung": "A"
+  },
+  {
+    "id": 431,
+    "cau_hoi": "Văn bản sau khi được mã hóa được gọi là gì?",
+    "options": [
+      "A. Bản mã",
+      "B. Khóa công khai",
+      "C. Mật mã đối xứng",
+      "D. Chứng chỉ"
+    ],
+    "dap_an_dung": "A"
+  }
+]
